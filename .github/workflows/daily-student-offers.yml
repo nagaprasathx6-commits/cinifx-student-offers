@@ -23,9 +23,6 @@ jobs:
       - uses: actions/checkout@v6
       - name: Daily source check
         if: github.event_name != 'push' || hashFiles('source-status.json') == ''
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_FREE_TIER: ${{ vars.GEMINI_FREE_TIER }}
         run: python3 source_watch.py
       - name: Record source status on schedule
         if: github.event_name != 'push'

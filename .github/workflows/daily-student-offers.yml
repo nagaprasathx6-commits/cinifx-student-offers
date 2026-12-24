@@ -1,0 +1,64 @@
+name: Student offers daily refresh
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - source-status.json
+  schedule:
+    - cron: '47 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: student-offers-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - name: Daily source check
+        if: github.event_name != 'push' || hashFiles('source-status.json') == ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FREE_TIER: ${{ vars.GEMINI_FREE_TIER }}
+        run: python3 source_watch.py
+      - name: Record source status on schedule
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "CINI FX Source Monitor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record daily official-source check"
+            git push origin HEAD:main
+          fi
+      - name: Build static site and validate source data
+        run: |
+          node --check offers.js
+          node --check app.js
+          mkdir -p dist
+          cp index.html style.css app.js offers.js logo.jpg dist/
+          if [ -f source-status.json ]; then cp source-status.json dist/; fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish verified static build
+        id: deployment
+        uses: actions/deploy-pages@v4

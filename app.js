@@ -52,7 +52,7 @@ if(typeof fetch==="function") fetch("source-status.json",{cache:"no-cache"}).the
  const stamp=new Date(m.checked_at);
  byId("monitor-title").textContent="Last automatic check: "+stamp.toLocaleString("en-IN",{timeZone:"Asia/Kolkata",dateStyle:"medium",timeStyle:"short"})+" IST";
  byId("monitor-summary").textContent=m.checked+" of "+m.total+" official sources returned useful text. "+m.changed+" changed since the previous check.";
- byId("monitor-note").textContent="Only clear, source-backed deadline changes are applied automatically. Other changes and AI hints need review before claiming. "+m.ai_status+".";
+ byId("monitor-note").textContent="Only clear, source-backed deadline changes are applied automatically. Other changes and source excerpts need review before claiming. "+m.ai_status+".";
  const byUrl=new Map(OFFERS.map(o=>[o.source,o]));
  const changed=m.sources.filter(s=>s.status.startsWith("source text changed")).slice(0,8);
  byId("monitor-changes").innerHTML=changed.map(s=>'<p><strong>'+esc(byUrl.get(s.url)?.name||new URL(s.url).hostname)+'</strong> — official terms changed; <a target="_blank" rel="noopener noreferrer" href="'+esc(s.url)+'">review source</a>.</p>').join("")+(m.hints||[]).slice(0,5).map(h=>'<p>Possible change: '+esc(h.evidence)+' <a target="_blank" rel="noopener noreferrer" href="'+esc(h.url)+'">Official source</a></p>').join("");

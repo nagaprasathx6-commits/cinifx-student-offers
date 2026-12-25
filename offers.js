@@ -13,7 +13,8 @@ const OFFERS = [
     "type": "Check eligibility",
     "symbol": "G",
     "theme": "sky",
-    "id": 1
+    "id": 1,
+    "verified": "2026-12-25"
   },
   {
     "name": "GitHub Student Developer Pack",
@@ -45,7 +46,8 @@ const OFFERS = [
     "type": "Discount",
     "symbol": "Ae",
     "theme": "violet",
-    "id": 3
+    "id": 3,
+    "verified": "2026-12-25"
   },
   {
     "name": "Apple Education",
@@ -61,7 +63,8 @@ const OFFERS = [
     "type": "Discount",
     "symbol": "Mac",
     "theme": "silver",
-    "id": 4
+    "id": 4,
+    "verified": "2026-12-25"
   },
   {
     "name": "NPTEL Jan–Apr 2027",
@@ -317,7 +320,8 @@ const OFFERS = [
     "type": "Discount",
     "symbol": "P",
     "theme": "mint",
-    "id": 20
+    "id": 20,
+    "verified": "2026-12-25"
   },
   {
     "name": "Google AI Pro student plan",
@@ -333,7 +337,8 @@ const OFFERS = [
     "type": "Discount",
     "symbol": "G",
     "theme": "sky",
-    "id": 21
+    "id": 21,
+    "verified": "2026-12-25"
   },
   {
     "name": "Samsung Student+",
@@ -670,5 +675,39 @@ const OFFERS = [
     "type": "Free offer",
     "symbol": "CC",
     "theme": "violet"
+  },
+  {
+    "id": 43,
+    "name": "Apple Creator Studio Education",
+    "category": "Design & media",
+    "price": "₹199/mo or ₹1,999/yr",
+    "audience": "College",
+    "timing": "Ongoing",
+    "deadline": "",
+    "summary": "Final Cut Pro, Logic Pro, Motion, Compressor and Pixelmator Pro; Apple devices required.",
+    "terms": "Verified degree-level students or eligible educators, Apple Account with valid payment method, annual eligibility checks. New subscribers get one month free, or three months with a qualifying new Mac/iPad. Automatically renews; education pricing does not support Family Sharing. App/device compatibility varies.",
+    "url": "https://creatorstudio.apple.com/en-in/info/student",
+    "source": "https://support.apple.com/en-in/126312",
+    "type": "Discount",
+    "symbol": "ACS",
+    "theme": "silver",
+    "verified": "2026-12-25"
+  },
+  {
+    "id": 44,
+    "name": "Adobe Acrobat Student Spaces",
+    "category": "AI & productivity",
+    "price": "₹0, fair-use limits",
+    "audience": "College",
+    "timing": "Limited time • no end date published",
+    "deadline": "",
+    "summary": "AI-powered flashcards, quizzes, study guides and document-based tutoring in your browser.",
+    "terms": "Designed for higher education and early-career learners aged 18+. Basic features can be tried without signing in; a free personal Adobe account unlocks available premium study tools. Free access is limited-time and standard study tools have fair-use limits; no published end date. Verify current availability on the provider page.",
+    "url": "https://www.adobe.com/in/acrobat/student-spaces.html",
+    "source": "https://helpx.adobe.com/acrobat/web/student-spaces/faqs.html",
+    "type": "Free offer",
+    "symbol": "Ac",
+    "theme": "rose",
+    "verified": "2026-12-25"
   }
 ];

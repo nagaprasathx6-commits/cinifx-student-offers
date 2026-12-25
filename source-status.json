@@ -1,0 +1,968 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-25T03:33:06+00:00",
+  "method": "Daily automated public source check; not confirmation of enrolment or checkout availability",
+  "ai_status": "No AI API or billing required",
+  "checked": 29,
+  "changed": 0,
+  "total": 44,
+  "sources": [
+    {
+      "url": "https://one.google.com/offer/studentoffer8?hl=en-GB",
+      "offer_ids": [
+        1
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:15+00:00",
+      "last_success": "2026-12-25T03:32:15+00:00",
+      "digest": "0559cbb1aaef64a3f5deadb7bab0c36b41dd073dedb1e876decc925c678d68d9",
+      "changed_at": null,
+      "line_hashes": [
+        "302b8984934a310ce67a55c047d8ad6b2d5298887ec82f2e6f0adf662dff0386",
+        "62ce960f6a5a37301aebd8b5fd847382e1fb1773dcc0689d415cca70ee5513a4",
+        "8339718da8e40ca3b46f8fc92bc1b65c6f1499fc16536aa505414f48ac540d61",
+        "bb9eea04e90ba5995cd24a9d0d422be1c472d053c209e074bbb2bfed647b6a8c",
+        "80b198a7ed5784390f03bf8369b50189795766dba17d4517c64d1f1f540314d4",
+        "05c4a2922cc1fd9579f991af5b9784e6dfd8c6ef812a41664ec1961b71cc25ef",
+        "c1ea6a49958b53f28a23150293f3536090171f58f140657dced4dc34aa56d4b8",
+        "afe47ac17749c3138ec748497fd672faf4e98bf5a1bba507695a1ace281c3992",
+        "d60c1d2eefae9f89b13074288bbbe334830c7341f9848e639325be6792701c22",
+        "abfcfda492cfd1786f8043be8139a730cc1bacc8e1e314d9fedcab32a6bd571d",
+        "2209232040f8f1ec1b69d982004375f90297d56b8c06908ce505b297ffe734aa",
+        "17afd7b5e06e126ec8c597eba0a3c54d3b909d4733d716993e5196ca7459e4d5",
+        "0fe74d89185821443a4338c1fd3fe94f10dd76876bdea66499606d231bcff02f",
+        "99ef1ebd3f24b7a95dd3e79910c133183834678448682c67407d3df257cd023e"
+      ],
+      "explicit_deadline": {
+        "offer_id": 1,
+        "date": "2026-12-31",
+        "label": "Redemption deadline from published terms; check account eligibility"
+      }
+    },
+    {
+      "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student",
+      "offer_ids": [
+        2
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:15+00:00",
+      "last_success": "2026-12-25T03:32:16+00:00",
+      "digest": "cb5449b35507062c5c5bd3b124f37773e5cdfacee867eada3324ebd68729d1d4",
+      "changed_at": null,
+      "line_hashes": [
+        "4337ae1e0b9dad438785b62058488adf3e09da3b3af5478519a5f2555c950da3",
+        "53eaeaf2f089add90100f2b901e5958ed2dd6f81f4459a833ecc0da0ce75ed5c",
+        "241bc693fe286ceda180671cc0264e221ca220eacd23a0cfb462d7d4b72376bd",
+        "1b6cd09c3bca3280b35cfcd8d616b6f665921d7493ae9fa8903133e1757ff7c8"
+      ]
+    },
+    {
+      "url": "https://www.adobe.com/in/offer-terms/cc-full-special-offer-intro.html",
+      "offer_ids": [
+        3
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:16+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://www.apple.com/in-edu/store",
+      "offer_ids": [
+        4
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:16+00:00",
+      "last_success": "2026-12-25T03:32:16+00:00",
+      "digest": "9fa45bd4a13bf882d84bc895a011e3363563d4184204dc1c129342dec12b75b4",
+      "changed_at": null,
+      "line_hashes": [
+        "9fa45bd4a13bf882d84bc895a011e3363563d4184204dc1c129342dec12b75b4"
+      ]
+    },
+    {
+      "url": "https://www.nptel.ac.in/semester",
+      "offer_ids": [
+        5
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:17+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://www.microsoft.com/en-in/education/products/office/",
+      "offer_ids": [
+        6
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:17+00:00",
+      "last_success": "2026-12-25T03:32:18+00:00",
+      "digest": "1cb6a6571665349770036ceb5fa9a04950d915e8cfa3aabe7671858fe9c51688",
+      "changed_at": null,
+      "line_hashes": [
+        "e361f0b7ede41dfd584d73d25bd7f13b3fe035d3767b1da1d5a48ebdc182dc15",
+        "e3289f980a63d3c4a562ece8dfc64205e3d8b7dd2a71d3d81a611a701d0458fd",
+        "675530fcb0dd1f13d75d676924ba8950b48bca6617fc984cbf910bab615bd484",
+        "92af6876aaa04b1a650311d04524a50e3ad70ffc6e28661c80b9f2fcc426cbe1",
+        "174a00a1885affffc4cb7cf84819ec3dfa11d2b11891c3d9e0da2ad8090c2e9e",
+        "204c71a92a325d9df1e16f06e45c7537dd294d27ca18958f56decfa8fed8f7d7",
+        "767ebd7e7ab2a4658637b8fe4c1a28944b5fd00889c353b07d3b9131c5a9a738",
+        "187b4bb4359ea011ef0db310b33d2a87b75419001bd8420552ae95ac7356c062",
+        "74209727e764df3e1d4656405b9982dced3722a684cbba9c2456b962036ca0a2",
+        "d6375d8387bedc980f2bc479f9018b8f51969131eb356a9e1da4391f0074f246",
+        "70d19213d1fd6797dbb856a379c39f6fb8b815b7c7fed71faab2be7acd5f1f00"
+      ]
+    },
+    {
+      "url": "https://www.notion.com/help/notion-for-education",
+      "offer_ids": [
+        7
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:18+00:00",
+      "last_success": "2026-12-25T03:32:18+00:00",
+      "digest": "4d2e3eb5b319677e649d619a322948f5feb521491ed737760a0be553274d2ffe",
+      "changed_at": null,
+      "line_hashes": [
+        "b137e9dcdef6e7d6ca17a0aeb73b2ff54d270b2c98e4ee0d7fb98baccb4a0193",
+        "cd1a1f7b82381d49327e559855f9ba25d35f15befdd392294c23be52e45c5c96",
+        "3ee5d82d7aa14b353bb0922ca04cfdef021fe38295059a5a031144cb8b209a29",
+        "5016e3d1a4bd4d48b7c9254917450dcb9d9b35c4b897d354d40ac69a2f7a8145",
+        "d8637e761ccd89a5d59b727cbdb5fc8cab0ed5cab2b435f6568525aa4927d4e1",
+        "794edf69c83ace3fc1e739a3a1918ec45adda4a7381557f57a2f532572c09deb",
+        "6db968863d319c1b05372109945428ac1772340df9878eec9e7fb75724060799",
+        "e76d12d62d8ef2b01ae2d8a89eca5bead784e533c17eb1dfc56d9675268c8988",
+        "40cb68694cbbbc224a10bc7e8cabd22dbb48a0e34fc17152ed55495d551392d4",
+        "f15708cb418d08f5d6e9ce3eb0b3edd5eb2706bf821763f688ae1f3d9721f3e5",
+        "311609a46090ba94c68612f80f4566bc52f2356abb05d6bc03b95fe99aeef677",
+        "0bb439f585217504547e2f4102418981443a58a6bb621b515b3b93f32fec70bd",
+        "b9154368805db71a6c55b24a08d1c8425cd1d003fce9c5bcda25aed402e7317b",
+        "1b59762cd952bf882a2bfa2b07a16f3eaf075c4755f310f424c80658b5ef7c25",
+        "f96602648fbcdb262b2d7880d53a68cdc5b0d2a8729eba682e19aebf00d47957",
+        "7438e2b5729f6892b8aa217a0227cf88241c5e08e7a21d8786dc2bbe49496795",
+        "e8463a456ca9b59b2b32642bace429fb02ca85679826393a2eb8228085339afe",
+        "b0420703bda184bb633d0e70e6466c2584c7daf342c3b6e217b089fffb196fdf",
+        "c314aacfb0217602b5cf7861120ef5b3f8c70586e0c4f586552300908feef45a",
+        "ed03131f2657dcf0d5ca70e5490f2d5c55fa74c11ab89e81e86049b7250b14df",
+        "8ea7fd63d5def4aa24e6dd8e3c548eaa820f4aefe47d6fc2f592037c34ce3f6b",
+        "6cae8e604a99f9263c6c2824721398864c9079e898cea64d5aa3877b235ce353",
+        "d402e3ff71a8afdcfce0b5685419990efa42ee19b8116ba350f4ce2a6813bf7b",
+        "b4f19eaf37c7358242ea08d9e647a989f6f8ba8952612a026bb2ee4d7d3b06bf",
+        "4a48d33434792dadecfc1142086e72ca7e9d59a860cab6bdf4458c9de76e5442",
+        "f42032b3b133dcf0cab8d48bcf9593e01995543c9bf99f1e7036597055a7e663",
+        "c85a36d452ec23159f43a341cd34a221a0bee02e3c5829bb21c2dc26dec1cbfb",
+        "ab3042acfb40514ef8e973f23e6fba85bf5938f821df49714f08d6919de09935",
+        "25c45f9f92926726098e62bd173e814460423f77b3b2fd4d3c8270001145ba5f",
+        "ae0fe2b93af73e4d3cdd51e1e33be802720497db4247ad13deda5e1c87eb5c4c",
+        "abf468962bb616979475c37792b547a18fe57bee191593bc8a51433649865617",
+        "4b90b0e7241f2822b6728e1ab4a87d34e7710d3becc8cb591eaf7b12b27253c5",
+        "581b32588618c662da018178f16ce9074711e36418fc5e5053ef1dabffecb627"
+      ]
+    },
+    {
+      "url": "https://www.jetbrains.com/academy/student-pack/",
+      "offer_ids": [
+        8
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:19+00:00",
+      "last_success": "2026-12-25T03:32:19+00:00",
+      "digest": "6f6069f25b69debccc0b9b382e7d861e00de6b79da72e3bcbb00c581470e357c",
+      "changed_at": null,
+      "line_hashes": [
+        "6f6069f25b69debccc0b9b382e7d861e00de6b79da72e3bcbb00c581470e357c"
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-in/pricing/offers/ms-azr-0170p/",
+      "offer_ids": [
+        9
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:19+00:00",
+      "last_success": "2026-12-25T03:32:28+00:00",
+      "digest": "ddad51e9ec27d0efb93103ec89b48ca18f2847326c9554395aaab148b7bf8284",
+      "changed_at": null,
+      "line_hashes": [
+        "2f521b95b52498e19bd1e8790841e9c41b9fb3dd43eb30190516d11e617b7a20",
+        "61f22cbbcdc9ec3912931dedb30b1b67309a73f63eb993043fb62ebfb41ffc4f",
+        "7b7706cb7c6e7b0035027e7a5c5b62baaf4f6964a8eeece3d2b41d8544b0be02",
+        "30b5b2181723c03a960d86378ae51575b9201e7051110674fb0f67991aeaf6af",
+        "f97ed7fa6db3b939dad0a056c232c69f7bc79cff20781231164a69011a42ebb6",
+        "6dd5d3d1f3995d6e9353b643244e9e8cbdb71067ce600fc1b935ece5ace2e6db",
+        "7132421188c7c98bcb328a35ac9b596e820304c330ec6d829c8a59cdd990e21c",
+        "141deda7687f991dba08586ede92e0da3ecf8085c2894f99b90b94195e1ab284",
+        "3052f0b443ba5740991e433b15be30518c717bb285c5366d67a04cd563f53476",
+        "8620647d6c99da6b40fdfe2512123e213b0ef5150098b3083d25bc8b4828f6f4",
+        "604f7dab854c2f26fc061721978c197e84d194dc518117143bec3de7a1a02d3d",
+        "139281a17ef073ef9b10156acc4a024c3913181f150cc652800860a39c456756",
+        "edac454e5810abd5ea0d61e8683c8846f818742f567d4a1bbc42a944295a4149"
+      ]
+    },
+    {
+      "url": "https://www.autodesk.com/in/support/account/education/students-educators/eligibility",
+      "offer_ids": [
+        10
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:28+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education-eligibility-application-and-verification",
+      "offer_ids": [
+        11
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:28+00:00",
+      "last_success": "2026-12-25T03:32:29+00:00",
+      "digest": "88b52290b6f82cf11e74d2826806a0f2bd07b19480bb63046bc5944eae18a867",
+      "changed_at": null,
+      "line_hashes": [
+        "318a4afd2ce5d0917dd1b754e149e6fa87dbe94e736b1287c36dd83d645bacf3",
+        "8122d072a43cc4cc04e4b7ac8f873bcad7413c40a73448ddb2df85d987f76a14",
+        "9772a0a26e0eca1b1bc50369039d0713a3f0c667ea562a48311b59865b6c0716",
+        "eb0f2c8e73453bf903539e89808cf961b68d24c5b1ca3f48b0b60c81b0f63b37",
+        "f0568c5cef5b87a4b5015d523398ef6e272e74ff738e4e84a9917836d8dae5c1",
+        "2c34e28c698e446b5fee00dafcf2dabb036df3c47b62f858789384ab3c6489d0",
+        "b3a9ef473992b160d4abc06eddc6c2607998e29b240dc4e6abd61e389879d19a",
+        "f6217815d13bfabd75daff0bbc4ff26096bbf16bd0cbc09dec8a6106dc7a1ba4",
+        "5061cfdf10e9f559e6947b120e69bf58003eb41c624b70e983e63e5fd3abb62e",
+        "99cda8e7e0ac4d15925556bad494922f0149d90b18a23c138312a6e7bf0c0c0a",
+        "39026b48bd4f9004600411fd0b9ca2f5544a5880479950fe7ccc7aa37c3ee98c",
+        "1418a752bf5b45deafb0f0f30258df405edeaa7e4be73136d0f598a0c77c9783",
+        "6aef16cebe6ce8b3e4ca6f4967330d6201a1b960d1217eff925820e17e118611",
+        "6e46dd0886cc8126674e52e95b0b420cbdbedd4b0ba0168368122c48a488f5b2",
+        "b7822fff25d6274e1d9d5f93b58fedfe457e74fba5e17fc6e54fc8709e3dcc2b",
+        "92c967cd3d5d2ee32107bceb3a51ca530f03547e933102cac40ac2ab0fa8dfce",
+        "f0c8bd15df0d2b5c42130d97dd67dd8d7dbb4c287e404577f37fbb5bb25f4c89",
+        "e231cc0903bc0ca3cf0d756d96c0be5c462529d597a1ae278c302d0b284bbc71",
+        "89d572d88d51b3d8d9623094cdc9b1d6f1e595957ba972401fc68745d5431790",
+        "24373b7ce5e40da4cbeace40259fe0952f7455fc54aa9e51a0b080f215e4ef70",
+        "49db802ddb13674aa6e1b672f4e83f95c03ae5c95a0780aefc6c27d0e35bcc79",
+        "a05cc18039e4bbfebfb6ab9e418639be55d9db6a50ac6fefb7d796f7eefb3e4d"
+      ]
+    },
+    {
+      "url": "https://www.canva.com/education/eligibility-guidelines/",
+      "offer_ids": [
+        12
+      ],
+      "status": "unavailable — HTTP 403",
+      "checked_at": "2026-12-25T03:32:29+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://unity.com/products/unity-student",
+      "offer_ids": [
+        13
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:30+00:00",
+      "last_success": "2026-12-25T03:32:30+00:00",
+      "digest": "ad5dd96f454a8a69026fecc0d841663da59138478369f735b273c3f0911af5ba",
+      "changed_at": null,
+      "line_hashes": [
+        "1b08a08727e5085ad6ee6920b61cb62e6875b296d46e338f65f15504fc7c4487",
+        "d81967bae72c85786e82b5786b8fe8fad06715a8f40eaf1a5d14ac6e31db58a5",
+        "0949f4f90d17d29a8372abdc22a2883431f46b0abefce4a8a2a1df25cc4c67c1",
+        "b2e7d5702ee4a9813191dbdfd96fc726f5f3e53d66213a05024ca02b3df9896e",
+        "d7886863925302946e296af951eb1bafea3383bda28eb795eaae8378e635375a",
+        "80c5269b80fe8b5f66d652957372418534e76a81b16d19928cd4ee8fef00cc33",
+        "b3583ad4534522703f7177d5a148a70bd685f86cf0864474a41dc4e079a4ebb6",
+        "44f268a23edf778d6c9d8963ed8e56ef5707e3c435d213fc746154bc7ee2b51c",
+        "56cae0fd913c1651cfbc17c419fbf437283f74e514d912798e1ea58dde4f3f3d",
+        "0a7475f906fcfbee743f9bb2eeea80bd9304970ff1e379d271b7a279cdaae0ae",
+        "1985614f03084a2b3dde89401b1658bc0800c3a9f1e3d9c0cc1c2ea072a23601",
+        "ff3f5d1feaa8adc0b8cc13006349b70c2deb6896c67ab7edd95c789a45c8c127",
+        "0db90fca1c451ecdf7b8bab3de86cb3719bb414baf655fc214193f9dd32a339f",
+        "85105f9e97bbb41906629d7d31d903868ee7ebd0ec5140e2fb178105a50d4a4e",
+        "0484bd0ffe4792ab8cfb67caa26576d42b288bc792d42763c97ce630afdd3681",
+        "dcf6a49dc1d70bca4cefb5856a57fffc058f72abf5a3fb89135507a3b54bad2e",
+        "db5c0ad9ff7de224b232f9bf49731bf2dc2f2bd94ed3c016339906c8ed4a77a1",
+        "e8d9a12b59d9ced79f94b2ccf193a5fe81ecba02fb63a181cff2fc21daa52d86",
+        "187427d13cf678642b9168be56d615e92dacd997e4fd29aac71d372e92dcd92d",
+        "eacaa78d290236e6849461ba81c0879584f55000f8404ca43d540a5a04fdf63c",
+        "0150983ba2500d59898783c3b59c0de48c76571b737858dd381ea06b52e71a87",
+        "b5ff7af9b1587f69044a14db6d1baa2c3bdea21395612c272149cae88bd5a7be",
+        "d9d792cdf08ad4f0a89bab22e1e0da67696e7d8da65adc534823a7484b786e0f"
+      ]
+    },
+    {
+      "url": "https://www.blender.org/about/",
+      "offer_ids": [
+        14
+      ],
+      "status": "unavailable — HTTP 403",
+      "checked_at": "2026-12-25T03:32:30+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://www.blackmagicdesign.com/in/products/davinciresolve/",
+      "offer_ids": [
+        15
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:31+00:00",
+      "last_success": "2026-12-25T03:32:31+00:00",
+      "digest": "1994daf29e5ec7dd1eb87e237c04d8269ba88f6934a3b20ce62ac6068b310483",
+      "changed_at": null,
+      "line_hashes": [
+        "0d5c1c6b330d3b15e5d7c4427be48b0fc8a62bdf107d58aac9e1707ef4850548",
+        "e45744d6cc5c5061c2eefa70dac9e206a2816aac3917b1d60e1145d037137143",
+        "ea336926abafa1f3d3ccc343c51c8dffb0b9fed178b503e27e5014d92b0efb71",
+        "f9ed4d6334edc45b0a3dec3ab52e40d8a714521fb510ed1020bb3972f5044739",
+        "6ffcf87ee05f50247a8bbd5411099082a5e275f865959ca0b315c798ad4cedb1",
+        "31f76fc97ee5a013fa9441accd267a220cbb64ea9d99391649cf255893a48823"
+      ]
+    },
+    {
+      "url": "https://helpx.adobe.com/in/express/web/adobe-express-for-education/for-educators/education-overview.html",
+      "offer_ids": [
+        16
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:32+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://www.foundry.com/education",
+      "offer_ids": [
+        17
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:32+00:00",
+      "last_success": "2026-12-25T03:32:33+00:00",
+      "digest": "7904e5a47592a4183a60389a94e03bc67f55072b916581621caa078705f73284",
+      "changed_at": null,
+      "line_hashes": [
+        "1cc9233f381d8461d4b9f7a3dcf276adac9ac434ba44ba60362385e82334e01f",
+        "2dac173a60a9e884e01b7d99207c34cf00528199a31691a6fc814eae5c67ae5d",
+        "03f9e64ce4da7903255e118e6b716046c8f3ffeadde9e8c60a96e4b7eff168c9",
+        "1e62c31d1c3a12066c231ec6f7c72c39549f75411eb42b0c193f8026df67fe03",
+        "3eaf486625ad03defa30e76e7f78b687f5bbc58cc5163a0d6c82b63028110ef9",
+        "d0f441a82e0dd4649f2a300632fb0bb32954ce504c6cd3ed2618fc126e0c2f47"
+      ]
+    },
+    {
+      "url": "https://www.foundry.com/products/nuke-family/non-commercial",
+      "offer_ids": [
+        18
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:34+00:00",
+      "last_success": "2026-12-25T03:32:34+00:00",
+      "digest": "a92a708ef45ef187994abf13dde37cac0056d76886b91610cd2110f2908d3f7a",
+      "changed_at": null,
+      "line_hashes": [
+        "147a20a9fd25565269786c829fe1e9a1fa87bb67dc595de0140dd8447eb6c0f4",
+        "e33d13401b84bdc16476318006e65b401e932bc43b8ed869d95953293daba5f1",
+        "9f634c4f67a3062d6fce4a5fcb788d96dc062e6f6f2ebef23b43e2e53c602554",
+        "4e53f020be3468aeb1bd694194299b3c30802cb2e34ad24746a029e2c34ccc1d",
+        "9bdf4fdb61849ac5f4311965cc1bbe79decba57519b123d595312e3e95845ba9",
+        "88480f48c31e11ede5a066d26ba5ca6c032e54167c7d7298655b168975217079",
+        "ebea89295091f7f4d0d75bceeed14f260bbd8ad0f848dcedd426a167d67dd6f3",
+        "c58b1b440b1699e56e4ea6cebf2402422451f7199eabaddda73bc6af1f7314fe",
+        "b43c9f0769e4442f8d2f78f91aaaff14612223742ff6f5dd86458ca071d4c3e3"
+      ]
+    },
+    {
+      "url": "https://www.sidefx.com/faq/apprentice/",
+      "offer_ids": [
+        19
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:35+00:00",
+      "last_success": "2026-12-25T03:32:35+00:00",
+      "digest": "2f6c79e1aba70b4e8c326bc5eaabb30074a59baa009471d53266f2b41400d075",
+      "changed_at": null,
+      "line_hashes": [
+        "30b285aadec20bd53bd921d69eba03eb5d53216850d91dc3bceb696248626243",
+        "279fa9d0b1da04936e1b6a025069983f1caa754d59333a8bde72358741b69614",
+        "6d4694b428765db195d25fe68f03294aa839f483df15cf4095848e0082475dba",
+        "f94e662030932fcdb46afcadad74931b52ece1097b25076a0f2edc417867ead3",
+        "9e2655e4328a6bfd8382e81950f3ba1f82113019c03c38be0a997b0115b8e7fe",
+        "4193d2b823deeb7d48a7d7779b1881f8d8fc5179db0cc5b5d7b5ec82bb2570c8"
+      ]
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro",
+      "offer_ids": [
+        20
+      ],
+      "status": "unavailable — HTTP 403",
+      "checked_at": "2026-12-25T03:32:36+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://support.google.com/googleone/answer/17422238",
+      "offer_ids": [
+        21
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:36+00:00",
+      "last_success": "2026-12-25T03:32:37+00:00",
+      "digest": "92bb6832d26a10472a50ee89dfa7681742ab6b9722ecf338314c1d142a5a42f0",
+      "changed_at": null,
+      "line_hashes": [
+        "287ecc427c2b23ac63e555c3c719bba32ace0f94ca85d73051756b4678af4d19",
+        "5fb7b1e3b66a794a7df86b4e0598805ead9d546bbd1c43d284b612060bc420ae",
+        "08756efbf96009515d7c098b916604c79d4545499fa09c95e4ca0cfa4c65afc3",
+        "920c7153314889579083d8d67fdd1f6d6b0abbf1b1a523fbefe59e63633f1b44",
+        "dc61ed58517fec6835c992279a6c9cfa7a990e335b10945c0dc79e0bead849b5",
+        "fda72ad3c8e3f5e7b831e52e2c89dd494e12a002473d4544f214abf3586cd1ba",
+        "8d253bc558f05af474cbe6fc0732a42db197ba1f0dc4071fcc02c9d39a22338f",
+        "3fee0db3c72822ca2cbe928eefbda2d7ccac235b17436ada4a79a76ff415e00d",
+        "f760c3af2ae4b4b23b12394cd352da1069a9b86491f73660c742e766d65e5688",
+        "886979f57a1f767409d8d7e4ee7c77cc673b21f3ae2ce624d46a30d4736924c4",
+        "a077d93b09d8417a139f41cf7989f89c7e70d602f135ea8318edc99e4d9a44dd",
+        "4ca21f209314192e94731ebf13c3039c327feb175f11269a1d64f79bd7551608",
+        "8266f88b156f99b1a5ecf577349e06dee629bec694d8ca3651a566f26d59a596",
+        "c0074953bf418c96376aa020750e99069b992a42196d90c19ab4d89fe870f281",
+        "b46daaac52eb23651058b38fbdc426bb593eff2dc583fcaa709fed9a205883c5",
+        "1a1e4b743107e003a9259a9ec0ac1b128363f6397dd92959acad7c5482ac0649",
+        "114c3352b7d10ae450007993f0c5e51ff48a5a53fc48345f7019e740922893c6",
+        "fe8bc2b707529f5e20f56737fd03260734b29a9a3d9efb7faeda3e208f454a01",
+        "f2022613354ff74b2c3243de4ac58cccd7e30f7bc18740c657bbd54a1e455148",
+        "d6e80092dba4518d9d78bb1ad929161756e1c2f3729c29f630db3e507ed6f0a5",
+        "cd4a34122d789dee3b116849135913bc1b6327788ef32ddd14da15488153ed04",
+        "f7a103088e51b302065dc47ce43e09cd5896035373e8d5f9ba69d1209cff2fbd",
+        "302e804dc0c50ae12e81bc0efa3f585f4b6ca7b93bdd51466acbc9bed8526f6a",
+        "0d2aeb41cc089e921281d8f9721c160aa96e84fbe428f87a09039d8a1513b6fe",
+        "b409cb7584164abb0e6a4db16a8461e924a413e881f92a3c4840b86e8deefbf1",
+        "01f5542610cbe611598a5231404af3ee400212b77c1a2666e836782096bdc4ed",
+        "33ee522172bcea9dd4cfe1f4297840376321e926e48e4891ec552e733d2b3f0d",
+        "df5c8771a0d1df8719dbc422210d5b4cb3070e6ad5bf5699db04fb5bdb3d46a5",
+        "53304d42ef9a2ae115afe2b1d26f8c8f1dc45dcb914698d47bf1445f514a2a77",
+        "9c0a0655d9c036844a3125d08b5a8b05aa54b11bfcc1f159323bc0e0c25d320e",
+        "67af94f0b91f1f17ffeed2343b341c2f264512d13acd288c4b74cd1e2ca9505c",
+        "09e5dc0f17159fa8cc463f9f7a1a6f6c550fe69e5d0e1bc3b6e0fa2189fba86a",
+        "1c7df89e5a76c0000376830952a05272c40d39fb40640f2e626319575a6bceb4",
+        "6c24a93a98610239c1d72a4e62d518892e6926ddc43b4d7263f2389942c3aeef",
+        "9f1194879c80540157af2e07a0a5624bec8af90a036bdaf84e61b0072862b3a0",
+        "b52a763faf0b5ea830c96a297d5ec159262e677a857fac083b36425bc1a050f9",
+        "1d2ed0a0f843cad51065636f0f070f14f66d4e34219fe49c9eebf43b338cbb40",
+        "4b421d647f52296e6edc1c087ed9442f85d1809c7767e0e0559b270beb6e7381",
+        "fdb2dfb55e0369be285c542c20380d927499b2efebaac69a5bc38289d57e69a0",
+        "4b0f3eb3a1fa4c083c04944223508235337f710ff37e4a54075f2237933f4ffd",
+        "549c831be4fdf5890b38a48beebe8b65466f357224dbd7296be10c03f6925e2b",
+        "8f76177451ce62a5613547bdb3c085be667d0ca8ddfcbcf589f52b35cf953001",
+        "01707a69f81d3235dbfd6d5fa5204d2e8b7c451eb9d2a2ac14bdc468b52bfb89"
+      ]
+    },
+    {
+      "url": "https://www.samsung.com/in/offer/student-discount/",
+      "offer_ids": [
+        22
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:37+00:00",
+      "last_success": "2026-12-25T03:32:38+00:00",
+      "digest": "8c89c824165edb39e58aaeecc2e7e22f94a3fefd09fc58be4c62dce8e5137aa2",
+      "changed_at": null,
+      "line_hashes": [
+        "3e5240b3c5695f09704b4c3e4a6ee69230cd3ef0462b9dd9812500310ef87d51",
+        "74f73db8d88b68bd385fd5131a16b4ed696a8548d169e10f031b0f2bcbb3caab",
+        "81b9d87ef2ee56a2e8fa93d21234b5496360d7ab80dffb8844c39d5acc19266f",
+        "939f841914173d8d349f3047bfd3ba51fdc40d8732f9f8208c71c086f759e752",
+        "0dee3fd62d8e558eb1f102abf4b04aace91413ffc0f0b2fff32fc09243b5feb0",
+        "d414ddd5318a634f4bf36deefd1d627f7a41ce22fba8f7c96235281236852afc",
+        "d5c93abfb5081b9cbc9e9bad29b81f92d2123f14512120486efcb21085d6a619",
+        "5db4946d1d9c577dd3ba132893c8e136f59a84d57d74f77d97132f32befbaa52",
+        "34e725016a861ea964f2d85c408030fb6f3c4e417783ab61f5018fab1c93deed",
+        "1ecc784b974a4b6611c62335bc8ee6abf788b422e9bc52a3493f07424d9ae520",
+        "ff4fc509f5ff8d1edae8257297b3fe4edad6558c2a59c6dad1f4d5ce7b6e91d9",
+        "40dced2be9458738df361944b9ecbe83764bdfc70b129029ca4af07b52c8476d",
+        "dc3be5e7f122ad8ea57c9b6e1e618905219b327ee7654e966c06f7401c7c0537",
+        "5cff8da8b14db69e29d325e0b2ef9eab96bd11d868c211af03fef0fb58df0ecf",
+        "89f152618b72fe7c567d5e37368da0090716010299591fc7eb70872555ef71b4",
+        "798182cd62ee3ca6fd395174f1393ebc6a91ee8ae68f6a67e9dc8f18798b547b",
+        "ecda2f7f125ea26d2619dd1b1540a06ec4c9196515b9910da95db094855279c4",
+        "3adf20bc518dce312c64d39c2c221632326d2b5fca9b328294376a36e2feab3b",
+        "41d766861ff144f520a8906b96396b4decf997db7c724671b0836d3027f51946",
+        "63ddd8cd3538759191934bdccd5ed0be79550fd8c2c0b8c61267f7b772a30ecc"
+      ]
+    },
+    {
+      "url": "https://www.lenovo.com/in/en/student/",
+      "offer_ids": [
+        23
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:38+00:00",
+      "last_success": "2026-12-25T03:32:40+00:00",
+      "digest": "96db70cf707f6c45977ef5574feb670f63310fc69ca27710da1f6e468eb606c9",
+      "changed_at": null,
+      "line_hashes": [
+        "bcab8d46b57cc724be320086b1ca579a1148370727a37daac4866717af610118",
+        "635eb3708bdaca9cca0dd0d31ad77a8d5d7c0f24ec04136a9f58a1001c5ba4b1",
+        "c16ceba4ae761dabcf83530ba39ea9c187ab86be8188714c592eadb3d402ee81",
+        "82d90ef9f1d1041217990c4f7e192687339643e53b2d32bf00d1cc39c8a34d47",
+        "8378a7220577da1ce9360b7a0092754d6e193f7bdc59b4c6c5000ceaa8060463",
+        "805ce0f937c448b045d4248c6b269a673571762a765c6b173bdc5d682b921ecf",
+        "dd20b4004627f2b9f9155e4c3a9085ef2444280d16ffc51195d3f2ad183b3c64",
+        "9779d0bd8187e9704d046255d01153db95bdf9d44b1ee06832c3c16dfaab924f",
+        "c4df81de958cd60d941e1577df0d392ae13200f2494d2adcffc43575c8168e66",
+        "6be1810975fb59d4bfec2f5612cf6f9251a50e693ddc56547c580e89b49e0b0a",
+        "650f00170defb228a0ad20b8add6319110fdf72b88cf792f1e80fa5c9f800dba",
+        "2fe3c5368035bc96ee2c546a3424dd4fa6d05eabfc9c6963b5bad2c3cdb60c97",
+        "4e067bf8885f621d7e31ba78b9c8ba927d79d010cd64310f235d435bb3138381",
+        "657c8130eb34fa14adab05895f1b0d628d765f5f051bd8aac088cf93e4ce5aac",
+        "4f41b8c8e4bdece281ce6f08cee26011974e86195636355108300125e79c3cfd",
+        "544d4c9be34b96bcae708a8a95ce5371b2033cfcf2206cff8277187a5947a17a",
+        "e0c21c0bca45a2da7127a344689c3b2a52003df04271b6be5822bdc91d02e622",
+        "9ceb3598b167dccfe69ae65577f5d35e1b27764630f72393930db5bfe6a0082e",
+        "95d76d5a9b5104895cc919c64f493670c60aa403e85708efa15640376d6b9076",
+        "4c45f46a4b885bba35444c7c4bb296f7b5006c42757caf7f4ce3f356f76c8cfb",
+        "873251198c300e4f9fbb8b2bc5f52647a15fc6cdb79ea13f823559ecc7545377",
+        "bc2420ecc42e53666f8a1c9ec730310765c95025c5b0b45fe22b4513375f8efc",
+        "3dd6c7a07cfb3a8482c57f582c3bb04acf40482d0194821b97f041e9d3cf15ef"
+      ]
+    },
+    {
+      "url": "https://in.store.asus.com/asus-for-education",
+      "offer_ids": [
+        24
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:40+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://support.apple.com/en-in/106008",
+      "offer_ids": [
+        25
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:41+00:00",
+      "last_success": "2026-12-25T03:32:41+00:00",
+      "digest": "54e71867e1127adec091e1c9ec9b886710f1d7920c6473d13a8b8294be51a086",
+      "changed_at": null,
+      "line_hashes": [
+        "1b1746dd9edbd2bd63e5456ac69f40c62df4af25376b309bacb6bc80abffd8c8",
+        "2a205df3f84d9c627b8229159a82f8caf0912dbb1309de430dd0b0e7626a6b2e",
+        "ad1c9054f947f2e022bd6ea29f2112b54b2ce76b975d9d46fc722789fdc7816e",
+        "5225a81d08ff39a00a0d3e531eff1c0af11c9320988b44e6547ca57db1f35995",
+        "6eb080ca5cbd5069b01f2f5a681d78ea5391448eb98d7802ee3f7233f4a125a3",
+        "143435b021a21c8cfbd01d9f13bbbb65c7980b4d1eb815b35a453ab53d38c337",
+        "3b2a22aaea189331ea0d62fbda9d723cf059d7e61e116bb16c863dd04e2cf78a"
+      ]
+    },
+    {
+      "url": "https://www.spotify.com/in-en/student/",
+      "offer_ids": [
+        26
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:42+00:00",
+      "last_success": "2026-12-25T03:32:42+00:00",
+      "digest": "91e5ecf8501bae14f4c2bbaaff8ae2a40481c617b7409bd60e773354d1d3142c",
+      "changed_at": null,
+      "line_hashes": [
+        "22cffdc2347dd68bdcb2117787891915ab7dd90e30c9c26e754a0d608d7c240c",
+        "7ba6594429851c6b77096f92d6550da0b45830f498fc3b2730d4bd33eb6e1490",
+        "4a25c04baff22d85a801ae59e7a532335a1addf6b2fa460eda0abd8a5ed09b0d",
+        "c2d8526b1fd49c77fab3d2c9e3cadb8e33d76ff8a978955b4eb91b8dab354475"
+      ]
+    },
+    {
+      "url": "https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html",
+      "offer_ids": [
+        27
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:42+00:00",
+      "last_success": "2026-12-25T03:32:43+00:00",
+      "digest": "5188d1fdde67f94715b24bd7992752d2ca576c2f746e54359fec34db70c1fc5b",
+      "changed_at": null,
+      "line_hashes": [
+        "42ad888528b671888d92d573843dc822bb5a0db1d5b0ef5407b6a631cc1f48c5",
+        "6854b19f7f624f316af4ae9180c77dd6f685944d2edef8efa9ffceb9f74feb40",
+        "74b262a17cb8b6e44ea1ffd6bd196288d2d7399ddebef23e1790b0436d4d433e",
+        "f19d2f7d4cbd595c4d6266b0861c517b5d98ea30591f5ed903a25ca0db0d7757",
+        "259838aabbb6f835f8bb7a984a2c1d0bbbbe7ac2e094458b2abfdb9f9878c935",
+        "1c07aad1718f0473cba6d0871a1120e1401bb8cb3330901e56bc1de1f3f9313d",
+        "e4ac7332a385bc03b147a66b5c2d60388c8e3091a33051de33244db9f2205bfe",
+        "9139814875c74ee1a15f397c8a71ed9991a638ca3475601cf2ba8ca09645ad62",
+        "0a41f04ba83fd2c6dff2440b500f27b51e23379b6b4e1312816ad92ce7ab51fb",
+        "d7f381c447bcab4f82ac3845dd29ddb8f850730aaaa2e35bfabd525d891fbd9a",
+        "7a6adc1d5faa32dcbf35d161b77a55bd6c943d3a92f580c453f2fab926cb32be",
+        "0d41a106eeab36d29e391fb20e29e146861e7fdf719658121d52cbd1099cd8e0",
+        "f78d25104ffb93366b8e5f1cac4c59c14cdbe6982ffc7db75823658735d98325",
+        "215f92c301f33a3ce4cafaf35b8fee4618ee7cb84d24af8792a3c0412c9be130",
+        "dc56a3337cf741ba62011013de6fc20ad98d08769f99d05cccbc8c26508561e4",
+        "3f2a1197172980c79edd812f11b6a783727fd0f1288a73017f41604aeab8a48f",
+        "7fb5df307e3cc291632d452bc6acd52d617ba1d686f246699ce40e354ad88740",
+        "a0c2ad7e873f46d31f2f11e3481776ec24aae95a4706bdb926b3894a0dbf865d",
+        "0465095e5a985682db8f20c7243df1b50528b8cfbbbef800df24dea90d81d438",
+        "3bb50169828fb332f2aede2cc549246e9ead65984d11b3146b8aa279fd576d44",
+        "2c158881307541cb40630f02efcf95c4ff2a2810741d2dced6f7e25afddf6c58",
+        "a151e0b4a491a3ab98f76141ba80cbc1f33f80fdd987c6d0ad78f99a3e8d61ef",
+        "0d4127c050270c6578de1f96bfde570b55852a8d6bf0d8c9341a37f80a9ce0c1",
+        "1f845862d06aacefcf4d0a699a9e89028fe7b5d129ff0789f545bbeff96d999a",
+        "44c44ec88f489880b49ec84cc6958762e0e915cf08689beae39b050249159b89",
+        "65684ca50488b928984dd2c738f5d2f1c9c4c6ab3db92ad601f32a6340bda72d",
+        "509ebd4e4036dcae2ae353bff12f0a28a242965f28a9805a520939ab2cb314f6",
+        "30d54759fd74d729cc0f2d7c828e6fa295175950256ff73054876b8febdec08f",
+        "786dff01fee426b1fd4342ba66182cb4ee48a8f8e345fcfe884cddd476ddfcf4",
+        "f2c1966c7bd12ee4d7883c590f9fa15b0c632652c9646ce0bb5c4b8b258b61a1",
+        "dd26f1f65a9481ce470d50d50e0cb595dea32dcea8c87b70742985fbb83a640b",
+        "2b978f0c223ad4a16f57a3c4c53c0db2112e8474b7af641d2e6f172bc05a3d52",
+        "7d5e63497a0a7a89b0bd94d54f26ce435dbe7fb72c05101348051c47a4c29581",
+        "3e95d3008df358b3881a5fcea7717d356367685d7f170c4596585c835d494a87",
+        "4f51c32a81727aa1d7417566fedb4dd78391fe4e1c4ba6d51c12335b6cc69b8f"
+      ]
+    },
+    {
+      "url": "https://swayam.gov.in/about",
+      "offer_ids": [
+        28
+      ],
+      "status": "not checked — no usable offer text",
+      "checked_at": "2026-12-25T03:32:43+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://blog.coursera.org/introducing-courseras-new-course-preview-experience/",
+      "offer_ids": [
+        29
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:48+00:00",
+      "last_success": "2026-12-25T03:32:49+00:00",
+      "digest": "355bc7a0d33425ccd52f674855927a9082aeb3e6c65b2dc8c0b74270a3e75c49",
+      "changed_at": null,
+      "line_hashes": [
+        "b7bedbf4f8ed547bff99c81be708a90f637febcc07459f3a22016656ad28fa61",
+        "42bef4660ebb77b0db101698763c7cdec8adad49697335ace060ba3c01b9ae3a",
+        "973a5f285f389e612b973d1bb77984f9429f9b2eb1defa35f85f6883db57f199",
+        "9d2d36ea2480da14b458be49a2d57a698ae6b6523acca01639ab394595e09206",
+        "ac759e8ec17a70ca4a5673ab27f078c977f599401e4077f81721ca8ad798ab11"
+      ]
+    },
+    {
+      "url": "https://skillsbuild.org/university/students",
+      "offer_ids": [
+        30
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:49+00:00",
+      "last_success": "2026-12-25T03:32:50+00:00",
+      "digest": "462cc13f31e3af497c9fe090f00ecf8fb2c1968bf850ede9abd73922c07edc08",
+      "changed_at": null,
+      "line_hashes": [
+        "2bcb35debe9d331d7135286bb79e8a787abeb6b3701588c7cc6d05a8af625e8e",
+        "248d6e99484d53b114f62623e202d1dff049f8cb9e626cfcc0b2b232eb9d7123",
+        "aae1fd6bc77fcb9b3b53f4239b77710d78ecba2972d55d8c0daf547be5ace8f6"
+      ]
+    },
+    {
+      "url": "https://ndl.iitkgp.ac.in/faq",
+      "offer_ids": [
+        31
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:50+00:00",
+      "last_success": "2026-12-25T03:32:53+00:00",
+      "digest": "8cb8c673869081c653e8d5c37592d6ccdf4063913c881cdf391f94c732a07d51",
+      "changed_at": null,
+      "line_hashes": [
+        "32ffa83a6fd22f70facd0e85418de88297e5ba80ca95f77091f04c180feaf9e6",
+        "673db3e23f3b19b2977a299ce45c6d00b45d871994e91da3e4ae79bb2321a5ab",
+        "c5ff7d2b5173342be58e988a3eb572d20cc56d4a4b9e168dd6a4346ee17ea228",
+        "8238ec63131872e28d3ee657071462e64c23b2dbdf71efa88da6b9dd79bd6f79",
+        "2642a45624c437d1a99f13d4c1c2bbfb294017a792a53f57c621ccbaca61041f",
+        "a3a23e4badd3f1afb4d220512ce04c79d95b3a3915c466949758eaa41c046790",
+        "73a7a155e5ba6399173561c95655ada7f8ae5dc054512d6ffd29a4b4e1c232c2",
+        "bd4f71884a49bb2de900614315a5e6823330dd753a1ca0308af387b49ac86645",
+        "bd436d14a603cedecd5869b2d875d2a154f99e334f7f4e98d24d49007d04e7b5"
+      ]
+    },
+    {
+      "url": "https://diksha.gov.in/help/energised-textbooks/consumption/learn-book.html",
+      "offer_ids": [
+        32
+      ],
+      "status": "not checked — no usable offer text",
+      "checked_at": "2026-12-25T03:32:53+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://scholarships.gov.in/All-Scholarships",
+      "offer_ids": [
+        33
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:56+00:00",
+      "last_success": "2026-12-25T03:32:59+00:00",
+      "digest": "7b183647eb010b267810db72b680f6e0003ed56d4d76abcaaafd0f5c54f25cfe",
+      "changed_at": null,
+      "line_hashes": [
+        "69fd17604ada5d12f6eaab81cec75ebbe56a086235bd4008788d99fc436b3fdf",
+        "54ed40efae68bf433f80c39bab6a1b865472b9e3a5f4bfa81421e5d3f12eb277",
+        "e7b246de1563a506f97fdecdccc4b8175d0dc10c60aedca45d99bb2bf55b94a0",
+        "57b5cc835f9fee06660b2b10cdcf6578c377a95db7ac61df8272cc7d8dd8299a",
+        "978db036f44360d82680666f3ff8ab676d37e1e06944acbfd27e04aec18e4f4c",
+        "dfa85afbfeaabc577ba03dac6a4401d876486046eebf2012a08af4102d078f21",
+        "46e67488693ac83b1cdd9f39afda285ee80c405609809e0f47ab5db56e2bf711",
+        "a8c66c24b9835fbae5e82262059cf0b88f03f54aad36c97c0b78b6923a89564a",
+        "f33c4962dd27f0160865153ae332e5a85a62982a26c0904415608ee023a51722",
+        "80716ce8c346903600166afd86cc6e6cb148b872e000c132e3be7bbc7cb947e1",
+        "0c3a3eb7a79a5f242489e11325d25ab89a57f5e209b99f0c7e0d17eb67d0b7c4",
+        "3ae60dccc2c470bfe3b158470fbe07fbb639d7064a0c21dd6dd99f97b1cf9cfc",
+        "ca3c47f4d0b7120ace541a70dd2e1b07dbf8a38bf3dcc754db63a4211c233ccd",
+        "13c0df430309a0ae959d42cba96185d78c5f8650909a30786737448eb71bc2b8",
+        "8e51a25a9e6e5d0065bf510e17d1b940ed537a0386a0011134d1aed1f113d1d4",
+        "d3f4049de5c577ca5df54a993e8e03ac001440aec3c0191255413fcecdfb8213",
+        "55df4d4ca192cb16354e453829db3300b6d9d2c5feacd6d4623310b03b43900b",
+        "e2b17f9bf92ce07360d8ab6c6e0da30f98a5e8930f6323c9f19b5d974696bed2",
+        "12bb10d384e84573a4ead15049b04a2c54a0cb02e8ba53d02f6b9315d11ec3a7",
+        "01a6ea472c1dfb0bc2cbb40c3e9d7d2a66acf7bd421246b96272d5fb395c72cd",
+        "c0c241a204b940a29525f7618db5870092e831ce62f4e7a9fc38a8b3ed560153",
+        "3d67a56cf3741823d4968732dfab9655e725a036bffe756258c3fbb251465fef",
+        "3733173cb2242f1c647848846f0e3ea1b1d06bc0680433b76f0be15f4c283ee0",
+        "3588466b4f2d14fff2f246a997714e87eb95505cb3931b7a509c0e4e4a335cda",
+        "2fdf27aba21951b0b7c5d77e6d56d32ea7941a30dc381a22db108ddfe3184284",
+        "5769c1f13b6614aa8e2e81574e6399d99468309f6f0ae40fbf023fe077aa4ace",
+        "c850d66b651b747b13a0a0e20caf96728dbe4b1d47d68afd569779e677b2232f",
+        "2641004febe3a3fd2433a41b17fc07d07049d0daa49d17bff6ce11b34dd838d2",
+        "65618b5b5e197d780437a0cdb88bf554da062b906b25044455605bee3a2c3f10",
+        "2ec7d4b91f660484fff48474daea4058187e474397d6d17f3b3f01f040a691ee",
+        "0776d2f5b947d1ba8c4fadfd0ced0848d17944e96a405304e4a03dee08ce2b79",
+        "a168bed20539766952d9aabe818b009b7dbb60f41311b05f68a3ca6ce0274ad7",
+        "2828a739f8a37fbe746dcfd169df10dac098b56fd553ca99bdd2d7215adf61ec",
+        "2b6b1e48ec38175347752eb46578eddef2f3ee00408e7849296df7129486aa02",
+        "04a1a35fcf7dd94d735267779cf0f4f2d86a671ff2e1a9a7454bd523061289e1",
+        "cd2d5d377d7b56bc83c5037e59dad5279b5b8a3c776e8cf1b4b0a9816d356e3d"
+      ]
+    },
+    {
+      "url": "https://www.nptel.ac.in/courses/109106086?semester=jan2027",
+      "offer_ids": [
+        34
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:32:59+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://nptel.ac.in/courses/107106583?semester=jan2027",
+      "offer_ids": [
+        35
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:32:59+00:00",
+      "last_success": "2026-12-25T03:33:01+00:00",
+      "digest": "24674b36f3acd6102546cf74e5bea4f2d3138da0929333a9262f0e6ea230243d",
+      "changed_at": null,
+      "line_hashes": [
+        "1832853793f92344f740b4c45c740f9b0e4f1caad9f95dc23191114248dd50dc",
+        "1cd4517880a44b8e18739eaad0a4c9c0360f3516b16618bcea82df99720db6ee",
+        "0ad68f108cf02467b500007c518d402915a8d8087f4524fa74595c75a5fb8765",
+        "5b7597e21064d23904090cf88d9faafd4538937fbe64ae70264ba2b8de4a0814",
+        "70b7c58c356ef22aab77119d3c39654dc466fa7c604abbae11642713123be3e8",
+        "0987409ee0e2ddb5a6104d86211b76d09bbde062073f1cfcc4dac2a2c57b8e6d",
+        "0ee9c4ba209e986a2a156c6aca1a982cf8f1577c6da4c579a53f2fed4cefaccc"
+      ]
+    },
+    {
+      "url": "https://www.nptel.ac.in/courses/106105191?semester=jan2027&tab=lessons",
+      "offer_ids": [
+        36
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:33:01+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://www.apple.com/in-edu/shop/back-to-school/terms-conditions",
+      "offer_ids": [
+        37
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:33:01+00:00",
+      "last_success": "2026-12-25T03:33:02+00:00",
+      "digest": "518b76350305f642029e0ad8e5a5850ab93dfe539638058f7e73bd3fca586a48",
+      "changed_at": null,
+      "line_hashes": [
+        "de1fe3cd3193e0d9e563e3c1f34f1dacb826a95409e9f4a476eecb3ad061c8c5",
+        "b6d816257b827b320cf03fe27401a6015349a3e3b010e5792ce57786f28fb9b7",
+        "cfe680d4215a9a590daf14c6c7e7c64f67784d34c0f2900b4531d092afc0b871",
+        "184a73d79492cb5028bb676f83138e4f4d73e542383d58a13196eb5f890d22b6",
+        "8c1d925f0f305f972d601ae454d03316affb6b1e9ab59e49bcf13a08826f669a",
+        "9b796030dd2ab2cee7c7d98efe43299a805502dd058e5c2547cfda12b423620c",
+        "591ae54830145d82f28061354129f29f366c8f1e9ab86f2132ae7040b1f9d68e",
+        "e800a54f3161c114bdf76e71a6b52a549d84ccf97531ed2e530f509e0b8a5081",
+        "efa64a8321436375aab6f5e3173d3d3cd2d436f4d6bac2742dbb452371ed68df",
+        "e4a97a502e1d67c74fa89d2479efd49e801db83caea734275f1dee374f1a071c",
+        "1688bf7b5355efbd5877d748c1f0e089c382c1f3c05e3eea80d496599fd5446d"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students",
+      "offer_ids": [
+        38
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:33:02+00:00",
+      "last_success": "2026-12-25T03:33:02+00:00",
+      "digest": "041564813dabd1c5e0fe37bd148dbebcf931fbae35287a1e578213293894bce9",
+      "changed_at": null,
+      "line_hashes": [
+        "72c40a5843a6715689a4575616ee02f34035ad9f7b9aa097130812a1af79367a",
+        "8ef8f4df04784ce7b7ade6e927818eadc6872f8f94387084ac4e62520858134c",
+        "6f170c29e3a21a6bbeec94c2ee156ce19d4389ec1fe97c9616556cfea8e3b38c",
+        "3b9f54035bba59b0ded1b8cdda220a3dc845ebe6a0df3c01fd166d7fa5085246",
+        "2d2c210ec2b69072c373787f17eb21186592acbbfc4f659b524f5f36e280d6f8",
+        "56ea65b6f9ea832baa91f9e1bf66cac9a330a88419147645e163df465c679e34",
+        "0b6b8298d63e7e093b5783da160519133c4ab1d390e37b104e1d48f6f0e80dbe",
+        "122a700393cb4e597a40060ad626b3eb59e45681ed4b6d970dd1143222cfd892",
+        "3c8ec1a67a5199354d6dd369b1624d5de5071416bb35a0f30e796e5353534caf",
+        "22cbc20c7900abb7263dacaed735dda9d0b1b6a2594b3437f99bfe62dd9463c3",
+        "a35e219eb2fab29ae2287b67d6aa0c1b2035adce5b9ed90824eec5a8c0336dfe",
+        "6b597bd8226917df2244378b001afc061faf66dc09e921865e96d7f9a1b5930c",
+        "92032b5c87fa5a2b14a8bdb920cdef494a0157202a93a572ac48720e68c14a48",
+        "5861d57ce7212cbf6ebe8de48abc9982ba74cf634a643743f315d9fdcab5f931",
+        "227f34ac156671af843be7c73b37fc11388f80066cb3b3d8e2651df237fb4f3c",
+        "71f0d5436f80c0e467dc74b334979cfad1c078b4f05eb0f6cf25dbf3aaae1f00",
+        "626feaf9912f09619160aa3ab5509b126ef6bca9e9fbb5d61874e57e780b15ef",
+        "8dd7612c0e5acbb2d2e57fc8f5a37fa666bfea71f2ef7bffe0a79931d46c54f3",
+        "70484507ad30ec676aca6c05d9a8a72c521c2d961cf54d1f396020250bdc01f0",
+        "4314fcd20251520851842ff4006036ee4613493d3ee8127ce2789f2d1f44cf15",
+        "aa53bd0abe374285fbff26c821e2c765072ca07dfdc23982ed88881a6fa69230",
+        "560cc844404f9eaa6668b4fbfead9fec22260bdd1055cbf8de9ab1beefed2244",
+        "305df63c2510ce3adb32a474dbe7f13df9d17443be25b074b573d72e85322bd4",
+        "16cd4b88768c711314e11dca85dd6360962d620422a8f40613fea173a726d101",
+        "1a92a85dc9f2c3c8eb9e61eba40928158891ed27c38a4ae3aabfb14063924ff6",
+        "e09894a1478346128363581862bc4c005e9f5fe7c15485242f70a9716fa803dd",
+        "9a8b3fd9ee865f83e16fe79865b676534a0e67c8314426af7d70f30230924dc8",
+        "8154f55d21153000d4720c8faedabf0431ed624d75b4f68473c93b16792bddcc",
+        "a4503f30eaae3a9ce84be79384d1a08f0b30d6048f53d035dc2ce7dd5b14c31d",
+        "380af8c2b370cbef88ca213430bc4733cf0f64ef51b23a9b11d64e15183df20a",
+        "e34f218dc8e470a00b0a405902815492a3b8209d844b8fd24e4465dcf62eb1c0",
+        "ac195ccef3f6e3f1b260f6065ab1536223624dc5328d6f8418ca8541e5d69f32"
+      ]
+    },
+    {
+      "url": "https://forum.cursor.com/t/new-campus-community-launches/164026",
+      "offer_ids": [
+        39
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:33:03+00:00",
+      "last_success": "2026-12-25T03:33:03+00:00",
+      "digest": "37ed2bd8c195119bc27113bd8a9c16e08b48c6e613fe87c890f6e56649888963",
+      "changed_at": null,
+      "line_hashes": [
+        "442b615e32e03d7aaea353bc07a3cf6bd79fb9fab851c0d0a00a31cdcb47f9f6",
+        "6b56724da06bc5fb3f189c684bb1a9bf2cacffeeb7b786894b3a62a2f71ee05c",
+        "93ee0e60e7f90510b18efb5c44bdbb58a2858d5bc45d3f131c30e68179a9e1dc",
+        "346fd89e2faeb16f2f65af6433e2a6aa9555f47fd1a7ae3e1b127fe33f1bbc3c"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/introducing-claude-for-education",
+      "offer_ids": [
+        40
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:33:03+00:00",
+      "last_success": "2026-12-25T03:33:04+00:00",
+      "digest": "8aeb3c4fa98726601c7c1422017ed16b7341d2b4838ac7b534ca695a80cc1377",
+      "changed_at": null,
+      "line_hashes": [
+        "d7037f70df68d2a450e454d61e03e37f0957880e53b84281934e10ace24c67da",
+        "32a7c6aaa76519c4d3d4ba957a8da2adcb45ae26d689a08bf76a166b56a7e250",
+        "1d40a1592b47fc3da1c6e2d265531db1c176e3d85b826bb10f88b2b9732b9d4e"
+      ]
+    },
+    {
+      "url": "https://helpx.adobe.com/in/creative-cloud/apps/manage-plans/k12-offer-india.html",
+      "offer_ids": [
+        41
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:33:04+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://helpx.adobe.com/in/creative-cloud/apps/manage-plans/higher-education-ste-offer-india.html",
+      "offer_ids": [
+        42
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:33:04+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    },
+    {
+      "url": "https://support.apple.com/en-in/126312",
+      "offer_ids": [
+        43
+      ],
+      "status": "checked",
+      "checked_at": "2026-12-25T03:33:05+00:00",
+      "last_success": "2026-12-25T03:33:05+00:00",
+      "digest": "bd141d60d0a2ccb7baa40b99be984f020fc8a5184fa402144df6c7de995177e5",
+      "changed_at": null,
+      "line_hashes": [
+        "e4f88eeeffa7d8bc7ded02f7e083d0ce71d95d21fee47438a8f49af15c4d48f2",
+        "bd627e211e1180fa8fa7426f7a3366cbefeada95fec319cd1fd5f45da242199a",
+        "7f9cd9b3667d35845c97c5e1f55cb61cda93521e170d3d1e7df0cc3ce2b117da"
+      ]
+    },
+    {
+      "url": "https://helpx.adobe.com/acrobat/web/student-spaces/faqs.html",
+      "offer_ids": [
+        44
+      ],
+      "status": "not checked — robots or access restriction",
+      "checked_at": "2026-12-25T03:33:06+00:00",
+      "last_success": null,
+      "digest": null,
+      "changed_at": null,
+      "line_hashes": []
+    }
+  ],
+  "hints": []
+}

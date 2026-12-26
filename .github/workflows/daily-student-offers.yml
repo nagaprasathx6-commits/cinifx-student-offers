@@ -40,6 +40,7 @@ jobs:
           node --check app.js
           mkdir -p dist
           cp index.html style.css app.js offers.js logo.jpg dist/
+          cp student-campus.webp student-photo-*.webp dist/
           if [ -f source-status.json ]; then cp source-status.json dist/; fi
       - uses: actions/upload-pages-artifact@v4
         with:

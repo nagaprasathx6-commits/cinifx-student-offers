@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 import re
 import time
+import os
 from urllib.parse import urlparse
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
@@ -22,6 +23,7 @@ TOPIC=re.compile(r'\b(student|education|school|college|university|scholarship|en
 VALUE=re.compile(r'\b(offer|free|discount|expire|expires|enrol|enroll|price|deadline|eligib|renew|certificate|enrollment|scholarship)\w*\b|₹|\$|\b20[2-9]\d\b',re.I)
 MAX_BYTES=3_000_000
 MAX_CHECK=50
+INITIAL_REVIEW="2026-12-24"
 class Text(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True);self.skip=0;self.parts=[];self.buf=[]
@@ -88,15 +90,18 @@ def inspect(url,ids,old,opener,robots):
         if not lines:entry['status']='not checked — no usable offer text';return entry,[]
         current=digest('\n'.join(sorted(lines)))
         entry['digest']=current;entry['line_hashes']=[digest(line) for line in lines];entry['last_success']=now()
-        entry['status']='checked' if not old.get('digest') or old['digest']==current else 'source text changed — verify eligibility'
-        if old.get('digest') and old['digest']!=current:entry['changed_at']=now()
+        entry['status']='checked'
+        if old.get('digest') and old['digest']!=current:
+            entry['changed_at']=now();entry['status']='source text changed — verify eligibility'
+            entry['changed_since_previous']=True
+        else: entry['changed_since_previous']=False
         return entry,lines
     except HTTPError as e:entry['status']=f'unavailable — HTTP {e.code}'
     except Exception:entry['status']='unavailable — network or access restriction'
     return entry,[]
 def explicit_deadline(url, ids, lines):
     # Only the exact, established Google One terms source has a known stable wording.
-    if 1 not in ids or urlparse(url).hostname != 'one.google.com' or not urlparse(url).path.startswith('/offer/studentoffer8'):
+    if 1 not in ids or urlparse(url).hostname != 'one.google.com' or urlparse(url).path != '/offer/studentoffer8':
         return None
     matches=[]
     for line in lines:
@@ -120,6 +125,14 @@ def source_hints(changed, previous):
         if evidence:
             hints.append({'url':item['url'],'evidence':evidence,'label':'Official source excerpt — review before claiming'})
     return hints
+def needs_review(item, offers):
+    # A stable digest on a subsequent day does not mean changed terms were
+    # editorially reviewed. Conservative date granularity: review must be
+    # on a calendar day after the latest observed change.
+    changed=item.get('changed_at')
+    if not changed:return False
+    date=changed[:10]
+    return any((o.get('verified') or INITIAL_REVIEW)<=date for o in offers if o['id'] in item['offer_ids'])
 def run():
     offers=read_offers()
     try: previous=json.loads(STATE.read_text())
@@ -131,12 +144,16 @@ def run():
     opener=build_opener(Redirects(allowed));robots={};records=[];changed=[]
     for url,ids in list(groups.items())[:MAX_CHECK]:
         item,lines=inspect(url,ids,old.get(url,{}),opener,robots);records.append(item)
-        if item['status'].startswith('source text changed'):changed.append((item,lines))
+        if item.get('changed_since_previous'):changed.append((item,lines))
+        if item['status']=='checked' and needs_review(item,offers):
+            item['status']='source text changed — editorial review pending'
         date=explicit_deadline(url,ids,lines)
         if date:item['explicit_deadline']={'offer_id':1,'date':date,'label':'Redemption deadline from published terms; check account eligibility'}
         time.sleep(.3)
     ai_status="No AI API or billing required";hints=source_hints(changed,old)
-    report={'schema':1,'checked_at':now(),'method':'Daily automated public source check; not confirmation of enrolment or checkout availability','ai_status':ai_status,'checked':sum(bool(x.get('last_success')) and x['status'] in ('checked','source text changed — verify eligibility') for x in records),'changed':len(changed),'total':len(groups),'sources':records,'hints':hints}
-    STATE.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    report={'schema':1,'checked_at':now(),'method':'Daily automated public source check; not confirmation of enrolment or checkout availability','ai_status':ai_status,'checked':sum(bool(x.get('last_success')) and (x['status']=='checked' or x['status'].startswith('source text changed')) for x in records),'changed':len(changed),'pending_review':sum(needs_review(x,offers) for x in records),'total':len(groups),'sources':records,'hints':hints}
+    temporary=STATE.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    os.replace(temporary,STATE)
     print(f"Public source scan: {report['checked']}/{report['total']} usable; {report['changed']} changed. {ai_status}")
 if __name__=='__main__':run()

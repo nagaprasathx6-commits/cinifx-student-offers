@@ -216,7 +216,7 @@ const OFFERS = [
     "category": "Design & media",
     "price": "Free",
     "audience": "All learners",
-    "timing": "Always available",
+    "timing": "Free edition • check current terms",
     "deadline": "",
     "summary": "3D, animation, rendering and VFX.",
     "terms": "Open-source software for everyone, including commercial work. No student ID required.",
@@ -232,7 +232,7 @@ const OFFERS = [
     "category": "Design & media",
     "price": "Free edition",
     "audience": "All learners",
-    "timing": "Always available",
+    "timing": "Free edition • check current terms",
     "deadline": "",
     "summary": "Editing, colour, audio and compositing.",
     "terms": "Free edition available to everyone; Studio is a separate paid upgrade. Supported formats and features vary.",
@@ -270,7 +270,7 @@ const OFFERS = [
     "terms": "Full-time students at schools teaching Foundry tools may qualify for free access; other full-time students US$99/year. Educational restrictions apply.",
     "url": "https://www.foundry.com/education/students",
     "source": "https://www.foundry.com/education",
-    "type": "Free offer",
+    "type": "Check eligibility",
     "symbol": "F",
     "theme": "dark",
     "id": 17
@@ -280,7 +280,7 @@ const OFFERS = [
     "category": "Design & media",
     "price": "Free",
     "audience": "All learners",
-    "timing": "Always available",
+    "timing": "Free edition • check current terms",
     "deadline": "",
     "summary": "Compositing practice and VFX learning.",
     "terms": "Personal learning and noncommercial use only. Feature/output limitations apply.",
@@ -296,7 +296,7 @@ const OFFERS = [
     "category": "Design & media",
     "price": "Free",
     "audience": "All learners",
-    "timing": "Always available",
+    "timing": "Free edition • check current terms",
     "deadline": "",
     "summary": "Procedural VFX learning.",
     "terms": "Noncommercial, personal projects only. Renewable 30-day licence; watermark and resolution restrictions.",
@@ -464,7 +464,7 @@ const OFFERS = [
     "terms": "Full course and certificates are not universally free. Aid subject to individual approval and course availability.",
     "url": "https://www.coursera.org/",
     "source": "https://blog.coursera.org/introducing-courseras-new-course-preview-experience/",
-    "type": "Free for everyone",
+    "type": "Check eligibility",
     "symbol": "Co",
     "theme": "blue",
     "id": 29
@@ -611,7 +611,8 @@ const OFFERS = [
     "type": "Expired / unavailable",
     "symbol": "GPT",
     "theme": "dark",
-    "id": 38
+    "id": 38,
+    "region": "US only"
   },
   {
     "name": "Cursor Student legacy offer",
@@ -743,6 +744,7 @@ const OFFERS = [
     "type": "Expired / unavailable",
     "symbol": "CDX",
     "theme": "dark",
-    "verified": "2026-12-26"
+    "verified": "2026-12-26",
+    "region": "US / Canada only"
   }
 ];

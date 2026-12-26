@@ -1,23 +1,33 @@
 # CINI FX Student Offers
-Independent India-focused student benefits guide, verified 24 December 2026.
- 
-## Run
-Open index.html in a browser. No server, build command, accounts or API keys are required. The single-file companion HTML has images, styles and data inlined and can also be opened directly.
+Independent India-focused directory of student benefits, software and educational resources. Prices and eligibility are dated editorial facts, not a guarantee of availability.
 
-## Edit
-- offers.js: listings, official links, exact deadlines, prices, eligibility, theme. Add new items with unique numeric id.
-- style.css: layout, brand styling, responsive behavior.
-- app.js: search, filtering, saved offers (browser local storage), details, and deadline handling.
+## Run safely
+Serve this folder with any static HTTP server, for example:
+```sh
+python3 -m http.server 8000
+```
+Open http://localhost:8000. No accounts, paid APIs or database. A direct file:// opening can display the directory, but the browser may block its automated JSON report, so HTTP is recommended.
 
-## Publish to GitHub Pages
-Create a new public repository (e.g. cinifx-student-offers) under the intended GitHub account. Upload the contents of this folder to its root. Settings > Pages > Deploy from a branch > main / (root). Do not overwrite the existing CINI FX portfolio. Wait for Pages to publish and open the actual URL shown by GitHub.
+## Design and editorial model
+- `offers.js`: curated listing data with unique numeric IDs, individual editorial review dates, official provider URLs, region and deadline fields. Preserve original IDs to preserve saved listings.
+- `style.css`: responsive graphite/blue and independently specified light theme.
+- `app.js`: local search (including Tamil category aliases), listing and source-status filters, pagination, bookmark persistence, details, expiry and retry states.
+- `source-status.json`: last public-source observation, separate from editorial verification. A successfully fetched page does **not** verify eligibility, prices or the provider's checkout. Source changes stay flagged until an editorial review dated after that observation. Unreadable reports and reports over 72 hours old are visible as unchecked.
+- Only an explicitly extracted, exact-provider Google One published deadline from a recent usable report can update the displayed timing; other claim terms require manual review. Failed reads cannot extend a deadline automatically.
+- Do not add unannounced promotions or guessed deadlines. Official provider links open separately. Student proof and payment information are never collected here.
+- Bookmarks and theme preference stay in local browser storage; clearing browser storage removes them. No authentication, analytics or private file upload. Illustrative WebP images are existing original CINI FX artwork, not provider product photos; the CINI FX logo is unchanged.
 
-## Editorial verification
-Data is a dated snapshot, not a promise of ongoing availability. 2027 listings are confirmed semester courses, not speculative promotions. Check each listed official source before updating. Student documents and payments must only be submitted to official providers. No personal information is collected by this site.
+## Daily automatic checks
+The existing GitHub Actions workflow checks listed official public pages daily (02:47 UTC / 08:17 IST), records `source-status.json`, and deploys GitHub Pages. Automated source checks respect access restrictions and use no paid service. Changed text is only a review signal. GitHub schedules can be delayed or disabled after inactivity.
+Manual refresh: Actions > Student offers daily refresh > Run workflow. Use the existing Pages source (GitHub Actions).
 
+## Validation
+```sh
+node --check offers.js
+node --check app.js
+python3 -m unittest -v test_source_watch.py
+```
+The unit tests do not call any external provider. Do not run the full source monitor simply to test the UI; use the latest report and controlled fixtures for unavailable/stale/date scenarios. An actual full run contacts each public source and may hit access restrictions.
 
-## Independent daily refresh (no paid account required)
-The workflow `.github/workflows/daily-student-offers.yml` checks listed official public pages once daily (02:47 UTC / 08:17 IST), saves `source-status.json`, then publishes via GitHub Pages using a standard Ubuntu runner. Expiry statuses work in the browser. Robots/access restrictions and unavailable pages remain clearly labelled; changed pages are not automatic proof of new offers. One explicitly worded Google terms deadline can update automatically; other price/eligibility changes need review. Keep Pages source on GitHub Actions. Manual refresh: Actions > Student offers daily refresh > Run workflow. Only the useful static files are deployed. The monitor stores public source status, not user data. GitHub scheduling can be delayed or disabled after inactivity; check Actions occasionally.
-
-### No AI subscription required
-Google Gemini API terms prohibit API clients directed towards or likely to be accessed by under-18 users (https://aistudio.google.com/docs/terms#age-requirements). This directory includes school students, so the independent updater does not use Gemini API or any paid API. It automatically checks approved public sources and flags text changes with short factual excerpts. Curated price and claim eligibility still require verification; the source status is not a claim guarantee.
+## Deployment and rollback
+The existing main-branch Pages workflow deploys the static site. Before publishing, preserve the current commit and run the validation commands with browser regression tests on desktop and mobile. Revert only the upgrade commit (or commits), never force-push or rewrite history. Then verify that the Pages workflow succeeds and that public file contents match the intended revision. Original pre-Elevate baseline: `e52b941a28a71bc64269924f3dfdd3960753dcd1`.

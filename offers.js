@@ -122,13 +122,14 @@ const OFFERS = [
     "timing": "Ongoing",
     "deadline": "",
     "summary": "Professional IDEs for studying and building projects.",
-    "terms": "Age 13+, accredited full-time program at least 1 year; educational non-commercial use. Annual renewal. Verify via school email, ISIC or GitHub Pack.",
+    "terms": "Age 13+, recognized full-time school/college students or eligible vocational students. Check current programme-duration and verification requirements; new bootcamp coupons stopped 1 Oct 2026. Educational non-commercial use; annual renewal.",
     "url": "https://www.jetbrains.com/academy/student-pack/",
     "source": "https://www.jetbrains.com/academy/student-pack/",
     "type": "Free offer",
     "symbol": "JB",
     "theme": "dark",
-    "id": 8
+    "id": 8,
+    "verified": "2026-12-26"
   },
   {
     "name": "Azure for Students",
@@ -709,5 +710,39 @@ const OFFERS = [
     "symbol": "Ac",
     "theme": "rose",
     "verified": "2026-12-25"
+  },
+  {
+    "id": 45,
+    "name": "Microsoft 365 Personal Student",
+    "category": "AI & productivity",
+    "price": "50% off monthly plan",
+    "audience": "College",
+    "timing": "Ongoing • verify at checkout",
+    "deadline": "",
+    "summary": "Desktop Office apps, Copilot with usage limits and 1 TB of personal OneDrive storage.",
+    "terms": "Full-time or part-time enrolled students at accredited colleges/universities; personal Microsoft account, payment method and verification required. Renews monthly at discounted pricing while eligible; reverify annually or full current monthly price applies. Cancel recurring billing to avoid future charges. Exact checkout price can vary.",
+    "url": "https://www.microsoft.com/en-in/microsoft-365/college-student-pricing",
+    "source": "https://www.microsoft.com/en-in/microsoft-365/college-student-pricing",
+    "type": "Discount",
+    "symbol": "365",
+    "theme": "blue",
+    "verified": "2026-12-26"
+  },
+  {
+    "id": 46,
+    "name": "Codex University Student Credits",
+    "category": "Coding & cloud",
+    "price": "Not available to India-based students",
+    "audience": "College",
+    "timing": "US/Canada only",
+    "deadline": "",
+    "summary": "The US$100 credit promotion is restricted to qualifying US and Canadian university students.",
+    "terms": "Currently enrolled in a degree-granting university in the US or Canada and resident there when claiming; SheerID verification and university email required. Credit expires after 12 months; these are Codex usage credits, not API credits. Not an India-wide offer.",
+    "url": "https://chatgpt.com/codex/students/",
+    "source": "https://chatgpt.com/codex/students/",
+    "type": "Expired / unavailable",
+    "symbol": "CDX",
+    "theme": "dark",
+    "verified": "2026-12-26"
   }
 ];

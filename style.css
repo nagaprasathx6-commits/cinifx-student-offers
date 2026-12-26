@@ -26,3 +26,21 @@
 .guidecards article{padding:20px}.guidephoto{height:135px;border-radius:14px;margin-bottom:15px}.guidecards h3{margin:12px 0 8px}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px;padding-top:40px}.hero h1{font-size:clamp(43px,10.5vw,74px)}.hero .hero-visual{min-height:0}.hero .hero-visual img{height:225px}.hero-caption{padding:30px 17px 15px}.feature{min-height:450px;padding:22px 20px 18px;gap:14px}.feature .copy{min-height:155px}.feature .art{height:172px}.offer{padding:13px}.offer .offer-visual{height:118px}.offer .save{top:20px;right:20px}.guidephoto{height:150px}}
 @media(max-width:450px){.hero .hero-visual img{height:195px}.hero{gap:18px}.offer .offer-visual{height:166px}.offer{padding:16px}.offer .save{right:24px;top:24px}.offer .offer-top{min-height:0}.feature .art{height:180px}.detail-visual{height:155px}}
+
+/* Unique editorial imagery: use complete source frames, never crop to a square. */
+.feature .art,.offer .offer-visual,.detail-visual{
+ width:100%;height:auto;aspect-ratio:2/1;min-height:0;max-height:none;
+ background:#f1f2f4;display:block;overflow:hidden;
+}
+.feature .art img,.offer-visual img,.detail-visual img{
+ width:100%;height:100%;object-fit:contain;object-position:center;display:block;
+}
+.hero .hero-visual{min-height:0;background:#101722}
+.hero .hero-visual img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
+.hero-caption{position:static;background:#101722;padding:15px 20px 17px}
+.guidephoto{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:#f1f2f4}
+.feature{min-height:440px}
+.feature .copy{min-height:170px}
+.offer .save{right:22px;top:22px}
+@media(max-width:760px){.hero-caption{padding:13px 17px}.feature .copy{min-height:155px}.feature{min-height:410px}.offer .save{top:18px;right:18px}}
+@media(max-width:450px){.offer .save{right:22px;top:22px}.offer .offer-visual,.detail-visual,.feature .art{height:auto;aspect-ratio:2/1}}

@@ -7,14 +7,14 @@ const OFFERS = [
     "timing": "Check account • Terms end 31 Dec",
     "deadline": "2026-12-31",
     "summary": "Google AI and 400 GB storage; availability depends on your account.",
-    "terms": "18+ at an eligible higher education institution, SheerID and personal Google account with payment method. Terms list 31 Dec 2026, but checkout may not show an offer for every account. Follow the official claim instructions; do not subscribe if pricing is not ₹0. Automatically renews at the regular price unless cancelled.",
+    "terms": "18+ at an eligible higher education institution; SheerID, personal Google account and qualifying payment method required. Redeem by 31 Dec 2026 if checkout shows ₹0. Family group members, supervised accounts, eligible third-party subscriptions and certain discounted bundles are excluded. After the offer, standard pricing renews unless cancelled.",
     "url": "https://support.google.com/googleone/answer/17422238?hl=en",
     "source": "https://one.google.com/offer/studentoffer8?hl=en-GB",
     "type": "Check eligibility",
     "symbol": "G",
     "theme": "sky",
     "id": 1,
-    "verified": "2026-12-25"
+    "verified": "2026-12-27"
   },
   {
     "name": "GitHub Student Developer Pack",
@@ -332,14 +332,14 @@ const OFFERS = [
     "timing": "Ongoing",
     "deadline": "",
     "summary": "Student discount and eligible Pro + YouTube Premium bundle.",
-    "terms": "India eligible where offered; annual verification, up to four consecutive years. Price shown on eligible sign-in; not a guaranteed free offer.",
+    "terms": "Eligible Indian higher education students can check the AI Pro + YouTube Premium student bundle; Google advertises up to 70% off. SheerID, personal account and qualifying payment method required; eligible for up to four consecutive years while studying. Checkout price and eligibility vary; not free.",
     "url": "https://support.google.com/googleone/answer/17422238",
     "source": "https://support.google.com/googleone/answer/17422238",
     "type": "Discount",
     "symbol": "G",
     "theme": "sky",
     "id": 21,
-    "verified": "2026-12-25"
+    "verified": "2026-12-27"
   },
   {
     "name": "Samsung Student+",
@@ -555,15 +555,16 @@ const OFFERS = [
     "price": "Free to learn",
     "audience": "All learners",
     "timing": "2027 enrolment live",
-    "deadline": "",
-    "summary": "NPTEL January 2027 semester course.",
-    "terms": "See official listing for enrolment and examination deadlines; optional paid certificate.",
+    "deadline": "2027-01-25",
+    "summary": "8-week NPTEL course covering visual design, typography, identity and publication design.",
+    "terms": "Enrol by 25 Jan 2027; course runs 18 Jan–12 Mar 2027. Intended for bachelor’s/master’s students and professionals; optional paid certificate exam (21 Mar 2027), exam registration closes 12 Feb 2027.",
     "url": "https://nptel.ac.in/courses/107106583?semester=jan2027",
     "source": "https://nptel.ac.in/courses/107106583?semester=jan2027",
     "type": "Upcoming 2027",
     "symbol": "GD",
     "theme": "violet",
-    "id": 35
+    "id": 35,
+    "verified": "2026-12-27"
   },
   {
     "name": "Programming in Java — IIT Kharagpur",

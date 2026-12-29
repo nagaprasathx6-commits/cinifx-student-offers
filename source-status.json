@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T03:38:20+00:00",
+  "checked_at": "2026-12-29T04:52:55+00:00",
   "method": "Daily automated public source check; not confirmation of enrolment or checkout availability",
   "ai_status": "No AI API or billing required",
   "checked": 31,
-  "changed": 1,
-  "pending_review": 1,
+  "changed": 2,
+  "pending_review": 2,
   "total": 46,
   "sources": [
     {
@@ -14,8 +14,8 @@
         1
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:31+00:00",
-      "last_success": "2026-12-28T03:37:31+00:00",
+      "checked_at": "2026-12-29T04:52:06+00:00",
+      "last_success": "2026-12-29T04:52:06+00:00",
       "digest": "0559cbb1aaef64a3f5deadb7bab0c36b41dd073dedb1e876decc925c678d68d9",
       "changed_at": null,
       "line_hashes": [
@@ -47,8 +47,8 @@
         2
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:31+00:00",
-      "last_success": "2026-12-28T03:37:32+00:00",
+      "checked_at": "2026-12-29T04:52:06+00:00",
+      "last_success": "2026-12-29T04:52:06+00:00",
       "digest": "cb5449b35507062c5c5bd3b124f37773e5cdfacee867eada3324ebd68729d1d4",
       "changed_at": null,
       "line_hashes": [
@@ -65,7 +65,7 @@
         3
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:37:32+00:00",
+      "checked_at": "2026-12-29T04:52:07+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -77,8 +77,8 @@
         4
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:32+00:00",
-      "last_success": "2026-12-28T03:37:32+00:00",
+      "checked_at": "2026-12-29T04:52:07+00:00",
+      "last_success": "2026-12-29T04:52:07+00:00",
       "digest": "9fa45bd4a13bf882d84bc895a011e3363563d4184204dc1c129342dec12b75b4",
       "changed_at": null,
       "line_hashes": [
@@ -92,7 +92,7 @@
         5
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:37:33+00:00",
+      "checked_at": "2026-12-29T04:52:08+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -104,8 +104,8 @@
         6
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:33+00:00",
-      "last_success": "2026-12-28T03:37:34+00:00",
+      "checked_at": "2026-12-29T04:52:08+00:00",
+      "last_success": "2026-12-29T04:52:10+00:00",
       "digest": "1cb6a6571665349770036ceb5fa9a04950d915e8cfa3aabe7671858fe9c51688",
       "changed_at": null,
       "line_hashes": [
@@ -129,8 +129,8 @@
         7
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:34+00:00",
-      "last_success": "2026-12-28T03:37:34+00:00",
+      "checked_at": "2026-12-29T04:52:11+00:00",
+      "last_success": "2026-12-29T04:52:11+00:00",
       "digest": "4d2e3eb5b319677e649d619a322948f5feb521491ed737760a0be553274d2ffe",
       "changed_at": null,
       "line_hashes": [
@@ -176,8 +176,8 @@
         8
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:34+00:00",
-      "last_success": "2026-12-28T03:37:35+00:00",
+      "checked_at": "2026-12-29T04:52:11+00:00",
+      "last_success": "2026-12-29T04:52:11+00:00",
       "digest": "6f6069f25b69debccc0b9b382e7d861e00de6b79da72e3bcbb00c581470e357c",
       "changed_at": null,
       "line_hashes": [
@@ -191,12 +191,12 @@
         9
       ],
       "status": "source text changed — verify eligibility",
-      "checked_at": "2026-12-28T03:37:35+00:00",
-      "last_success": "2026-12-28T03:37:44+00:00",
-      "digest": "bcb599410c4f3c5e21c98f32327e4283461ab138da8f8f0688c5099e15801152",
-      "changed_at": "2026-12-28T03:37:44+00:00",
+      "checked_at": "2026-12-29T04:52:12+00:00",
+      "last_success": "2026-12-29T04:52:20+00:00",
+      "digest": "5f87ba9f47569b1b971c0713ac238d429ed93edff2a010b95b17e2d0a4db6d94",
+      "changed_at": "2026-12-29T04:52:20+00:00",
       "line_hashes": [
-        "d59de12f09fd1c16630466bc182f907fb794c355fd420d426fc8313b6ea89fde",
+        "69a06ae82a690d710218d1501af88d64caa34fa6809f8d8c18e94b9afbb0e42a",
         "61f22cbbcdc9ec3912931dedb30b1b67309a73f63eb993043fb62ebfb41ffc4f",
         "7b7706cb7c6e7b0035027e7a5c5b62baaf4f6964a8eeece3d2b41d8544b0be02",
         "30b5b2181723c03a960d86378ae51575b9201e7051110674fb0f67991aeaf6af",
@@ -218,7 +218,7 @@
         10
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:37:45+00:00",
+      "checked_at": "2026-12-29T04:52:20+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -230,8 +230,8 @@
         11
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:45+00:00",
-      "last_success": "2026-12-28T03:37:45+00:00",
+      "checked_at": "2026-12-29T04:52:21+00:00",
+      "last_success": "2026-12-29T04:52:21+00:00",
       "digest": "88b52290b6f82cf11e74d2826806a0f2bd07b19480bb63046bc5944eae18a867",
       "changed_at": null,
       "line_hashes": [
@@ -266,7 +266,7 @@
         12
       ],
       "status": "unavailable — HTTP 403",
-      "checked_at": "2026-12-28T03:37:46+00:00",
+      "checked_at": "2026-12-29T04:52:21+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -278,8 +278,8 @@
         13
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:46+00:00",
-      "last_success": "2026-12-28T03:37:46+00:00",
+      "checked_at": "2026-12-29T04:52:22+00:00",
+      "last_success": "2026-12-29T04:52:22+00:00",
       "digest": "ad5dd96f454a8a69026fecc0d841663da59138478369f735b273c3f0911af5ba",
       "changed_at": null,
       "line_hashes": [
@@ -315,7 +315,7 @@
         14
       ],
       "status": "unavailable — HTTP 403",
-      "checked_at": "2026-12-28T03:37:47+00:00",
+      "checked_at": "2026-12-29T04:52:22+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -327,8 +327,8 @@
         15
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:47+00:00",
-      "last_success": "2026-12-28T03:37:47+00:00",
+      "checked_at": "2026-12-29T04:52:23+00:00",
+      "last_success": "2026-12-29T04:52:25+00:00",
       "digest": "1994daf29e5ec7dd1eb87e237c04d8269ba88f6934a3b20ce62ac6068b310483",
       "changed_at": null,
       "line_hashes": [
@@ -347,7 +347,7 @@
         16
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:37:48+00:00",
+      "checked_at": "2026-12-29T04:52:26+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -359,8 +359,8 @@
         17
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:48+00:00",
-      "last_success": "2026-12-28T03:37:49+00:00",
+      "checked_at": "2026-12-29T04:52:26+00:00",
+      "last_success": "2026-12-29T04:52:27+00:00",
       "digest": "7904e5a47592a4183a60389a94e03bc67f55072b916581621caa078705f73284",
       "changed_at": null,
       "line_hashes": [
@@ -379,8 +379,8 @@
         18
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:49+00:00",
-      "last_success": "2026-12-28T03:37:49+00:00",
+      "checked_at": "2026-12-29T04:52:27+00:00",
+      "last_success": "2026-12-29T04:52:28+00:00",
       "digest": "a92a708ef45ef187994abf13dde37cac0056d76886b91610cd2110f2908d3f7a",
       "changed_at": null,
       "line_hashes": [
@@ -402,8 +402,8 @@
         19
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:50+00:00",
-      "last_success": "2026-12-28T03:37:50+00:00",
+      "checked_at": "2026-12-29T04:52:28+00:00",
+      "last_success": "2026-12-29T04:52:28+00:00",
       "digest": "2f6c79e1aba70b4e8c326bc5eaabb30074a59baa009471d53266f2b41400d075",
       "changed_at": null,
       "line_hashes": [
@@ -422,7 +422,7 @@
         20
       ],
       "status": "unavailable — HTTP 403",
-      "checked_at": "2026-12-28T03:37:50+00:00",
+      "checked_at": "2026-12-29T04:52:28+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -434,8 +434,8 @@
         21
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:51+00:00",
-      "last_success": "2026-12-28T03:37:51+00:00",
+      "checked_at": "2026-12-29T04:52:29+00:00",
+      "last_success": "2026-12-29T04:52:29+00:00",
       "digest": "92bb6832d26a10472a50ee89dfa7681742ab6b9722ecf338314c1d142a5a42f0",
       "changed_at": null,
       "line_hashes": [
@@ -491,8 +491,8 @@
         22
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:51+00:00",
-      "last_success": "2026-12-28T03:37:52+00:00",
+      "checked_at": "2026-12-29T04:52:30+00:00",
+      "last_success": "2026-12-29T04:52:31+00:00",
       "digest": "8c89c824165edb39e58aaeecc2e7e22f94a3fefd09fc58be4c62dce8e5137aa2",
       "changed_at": null,
       "line_hashes": [
@@ -525,8 +525,8 @@
         23
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:52+00:00",
-      "last_success": "2026-12-28T03:37:53+00:00",
+      "checked_at": "2026-12-29T04:52:31+00:00",
+      "last_success": "2026-12-29T04:52:31+00:00",
       "digest": "96db70cf707f6c45977ef5574feb670f63310fc69ca27710da1f6e468eb606c9",
       "changed_at": null,
       "line_hashes": [
@@ -562,7 +562,7 @@
         24
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:37:53+00:00",
+      "checked_at": "2026-12-29T04:52:32+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -574,8 +574,8 @@
         25
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:53+00:00",
-      "last_success": "2026-12-28T03:37:53+00:00",
+      "checked_at": "2026-12-29T04:52:32+00:00",
+      "last_success": "2026-12-29T04:52:32+00:00",
       "digest": "54e71867e1127adec091e1c9ec9b886710f1d7920c6473d13a8b8294be51a086",
       "changed_at": null,
       "line_hashes": [
@@ -595,8 +595,8 @@
         26
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:54+00:00",
-      "last_success": "2026-12-28T03:37:54+00:00",
+      "checked_at": "2026-12-29T04:52:32+00:00",
+      "last_success": "2026-12-29T04:52:33+00:00",
       "digest": "91e5ecf8501bae14f4c2bbaaff8ae2a40481c617b7409bd60e773354d1d3142c",
       "changed_at": null,
       "line_hashes": [
@@ -613,8 +613,8 @@
         27
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:37:54+00:00",
-      "last_success": "2026-12-28T03:37:55+00:00",
+      "checked_at": "2026-12-29T04:52:33+00:00",
+      "last_success": "2026-12-29T04:52:34+00:00",
       "digest": "5188d1fdde67f94715b24bd7992752d2ca576c2f746e54359fec34db70c1fc5b",
       "changed_at": null,
       "line_hashes": [
@@ -662,7 +662,7 @@
         28
       ],
       "status": "not checked — no usable offer text",
-      "checked_at": "2026-12-28T03:37:55+00:00",
+      "checked_at": "2026-12-29T04:52:34+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -674,8 +674,8 @@
         29
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:02+00:00",
-      "last_success": "2026-12-28T03:38:02+00:00",
+      "checked_at": "2026-12-29T04:52:39+00:00",
+      "last_success": "2026-12-29T04:52:40+00:00",
       "digest": "355bc7a0d33425ccd52f674855927a9082aeb3e6c65b2dc8c0b74270a3e75c49",
       "changed_at": null,
       "line_hashes": [
@@ -693,8 +693,8 @@
         30
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:02+00:00",
-      "last_success": "2026-12-28T03:38:03+00:00",
+      "checked_at": "2026-12-29T04:52:40+00:00",
+      "last_success": "2026-12-29T04:52:40+00:00",
       "digest": "462cc13f31e3af497c9fe090f00ecf8fb2c1968bf850ede9abd73922c07edc08",
       "changed_at": null,
       "line_hashes": [
@@ -710,8 +710,8 @@
         31
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:03+00:00",
-      "last_success": "2026-12-28T03:38:06+00:00",
+      "checked_at": "2026-12-29T04:52:41+00:00",
+      "last_success": "2026-12-29T04:52:43+00:00",
       "digest": "8cb8c673869081c653e8d5c37592d6ccdf4063913c881cdf391f94c732a07d51",
       "changed_at": null,
       "line_hashes": [
@@ -733,7 +733,7 @@
         32
       ],
       "status": "not checked — no usable offer text",
-      "checked_at": "2026-12-28T03:38:06+00:00",
+      "checked_at": "2026-12-29T04:52:44+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -745,8 +745,8 @@
         33
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:10+00:00",
-      "last_success": "2026-12-28T03:38:13+00:00",
+      "checked_at": "2026-12-29T04:52:45+00:00",
+      "last_success": "2026-12-29T04:52:48+00:00",
       "digest": "7b183647eb010b267810db72b680f6e0003ed56d4d76abcaaafd0f5c54f25cfe",
       "changed_at": null,
       "line_hashes": [
@@ -795,7 +795,7 @@
         34
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:38:13+00:00",
+      "checked_at": "2026-12-29T04:52:49+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -807,8 +807,8 @@
         35
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:14+00:00",
-      "last_success": "2026-12-28T03:38:15+00:00",
+      "checked_at": "2026-12-29T04:52:49+00:00",
+      "last_success": "2026-12-29T04:52:50+00:00",
       "digest": "24674b36f3acd6102546cf74e5bea4f2d3138da0929333a9262f0e6ea230243d",
       "changed_at": null,
       "line_hashes": [
@@ -828,7 +828,7 @@
         36
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:38:15+00:00",
+      "checked_at": "2026-12-29T04:52:50+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -840,8 +840,8 @@
         37
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:15+00:00",
-      "last_success": "2026-12-28T03:38:15+00:00",
+      "checked_at": "2026-12-29T04:52:51+00:00",
+      "last_success": "2026-12-29T04:52:51+00:00",
       "digest": "518b76350305f642029e0ad8e5a5850ab93dfe539638058f7e73bd3fca586a48",
       "changed_at": null,
       "line_hashes": [
@@ -865,8 +865,8 @@
         38
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:16+00:00",
-      "last_success": "2026-12-28T03:38:16+00:00",
+      "checked_at": "2026-12-29T04:52:51+00:00",
+      "last_success": "2026-12-29T04:52:51+00:00",
       "digest": "041564813dabd1c5e0fe37bd148dbebcf931fbae35287a1e578213293894bce9",
       "changed_at": null,
       "line_hashes": [
@@ -911,8 +911,8 @@
         39
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:16+00:00",
-      "last_success": "2026-12-28T03:38:17+00:00",
+      "checked_at": "2026-12-29T04:52:52+00:00",
+      "last_success": "2026-12-29T04:52:52+00:00",
       "digest": "37ed2bd8c195119bc27113bd8a9c16e08b48c6e613fe87c890f6e56649888963",
       "changed_at": null,
       "line_hashes": [
@@ -929,8 +929,8 @@
         40
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:17+00:00",
-      "last_success": "2026-12-28T03:38:17+00:00",
+      "checked_at": "2026-12-29T04:52:52+00:00",
+      "last_success": "2026-12-29T04:52:53+00:00",
       "digest": "8aeb3c4fa98726601c7c1422017ed16b7341d2b4838ac7b534ca695a80cc1377",
       "changed_at": null,
       "line_hashes": [
@@ -946,7 +946,7 @@
         41
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:38:18+00:00",
+      "checked_at": "2026-12-29T04:52:53+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -958,7 +958,7 @@
         42
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:38:18+00:00",
+      "checked_at": "2026-12-29T04:52:53+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -970,8 +970,8 @@
         43
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:18+00:00",
-      "last_success": "2026-12-28T03:38:19+00:00",
+      "checked_at": "2026-12-29T04:52:54+00:00",
+      "last_success": "2026-12-29T04:52:54+00:00",
       "digest": "bd141d60d0a2ccb7baa40b99be984f020fc8a5184fa402144df6c7de995177e5",
       "changed_at": null,
       "line_hashes": [
@@ -987,7 +987,7 @@
         44
       ],
       "status": "not checked — robots or access restriction",
-      "checked_at": "2026-12-28T03:38:19+00:00",
+      "checked_at": "2026-12-29T04:52:54+00:00",
       "last_success": null,
       "digest": null,
       "changed_at": null,
@@ -998,13 +998,13 @@
       "offer_ids": [
         45
       ],
-      "status": "checked",
-      "checked_at": "2026-12-28T03:38:19+00:00",
-      "last_success": "2026-12-28T03:38:20+00:00",
-      "digest": "52fef4e18b8a2ce1c75bb449e3c42d1edd6d092d50de3c6e1cfaf561d0f63be8",
-      "changed_at": null,
+      "status": "source text changed — verify eligibility",
+      "checked_at": "2026-12-29T04:52:54+00:00",
+      "last_success": "2026-12-29T04:52:54+00:00",
+      "digest": "60ed9373715dc55123020170de321eabc3fe3b1d22506b97378c4472aae299d3",
+      "changed_at": "2026-12-29T04:52:54+00:00",
       "line_hashes": [
-        "1133e728593d407ca7820568b2a823cf3924fd446b52149e874c43b1b651fbc2",
+        "736b2987bb20251a9c38ac19c81cdfd5705eec3e36c655bd9674ddc7400afd33",
         "6f98d56e7f65c6ae5fcd64c4e905d47e712927dce04bfeb030216479ecb27e50",
         "fb1a934a99ee43307c90df774c3ce4547e724074b2224ca8de51ffb1b51c788e",
         "070f12d92f58397871e06974bd076b5d14637315af88a607b43925f00502fce4",
@@ -1025,7 +1025,7 @@
         "2bdcbef25d6b97559e946ea64c924e8deab7ab08c5f30d4ce58c402db516d95f",
         "b47304cd371d049f24eb0be8ea92e2e0f082441613b4f0db1a2777566c42bcbe"
       ],
-      "changed_since_previous": false
+      "changed_since_previous": true
     },
     {
       "url": "https://chatgpt.com/codex/students/",
@@ -1033,8 +1033,8 @@
         46
       ],
       "status": "checked",
-      "checked_at": "2026-12-28T03:38:20+00:00",
-      "last_success": "2026-12-28T03:38:20+00:00",
+      "checked_at": "2026-12-29T04:52:55+00:00",
+      "last_success": "2026-12-29T04:52:55+00:00",
       "digest": "3ce0403a8c574e7e65c176f91702237d9e41b83f5ff44036eb67f9224981a755",
       "changed_at": null,
       "line_hashes": [
@@ -1054,7 +1054,12 @@
   "hints": [
     {
       "url": "https://azure.microsoft.com/en-in/pricing/offers/ms-azr-0170p/",
-      "evidence": "Azure for College Students—Offer Details | Microsoft Azure This is the Trace Id: f363ae9db9de50b222654e7e2421474e",
+      "evidence": "Azure for College Students—Offer Details | Microsoft Azure This is the Trace Id: cd135a6edd01bc04012d5a28333ed6bf",
+      "label": "Official source excerpt — review before claiming"
+    },
+    {
+      "url": "https://www.microsoft.com/en-in/microsoft-365/college-student-pricing",
+      "evidence": "Microsoft Student Discount on Office, Word | Microsoft 365 This is the Trace Id: f554f74835c3d2527bd9df2170686c92",
       "label": "Official source excerpt — review before claiming"
     }
   ]
